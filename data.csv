@@ -1,0 +1,751 @@
+beneficiary_id,age,gender,education_level,employment_status,income_level,program_type,attendance_rate,participation_score,pre_skill_score,post_skill_score,support_received,has_smartphone,internet_access,financial_difficulty,distance_to_center,completed_program,impact_score,impact_category,dropout_risk
+BEN-0001,20,Female,Secondary,Self-employed,Low,Tech Skills,41.7,6,3,4,Yes,Yes,Poor,Low,Far,No,37,Low,High
+BEN-0002,50,Male,Secondary,Unemployed,Low,Health,75.4,8,5,10,Yes,Yes,Poor,Medium,Near,Yes,75,High,Low
+BEN-0003,45,Female,Secondary,Unemployed,Low,Livelihood,64.0,4,3,6,Yes,No,Poor,High,Moderate,Yes,58,Medium,High
+BEN-0004,35,Female,Secondary,Student,Low,Tech Skills,58.6,6,4,9,No,Yes,Good,Medium,Far,No,45,Low,High
+BEN-0005,35,Male,Tertiary,Student,Low,Livelihood,57.0,4,6,8,No,Yes,Good,Medium,Near,No,33,Low,Medium
+BEN-0006,54,Female,Tertiary,Unemployed,Low,Tech Skills,66.5,4,4,6,No,Yes,Good,Medium,Moderate,No,36,Low,Medium
+BEN-0007,19,Male,Secondary,Student,Low,Livelihood,50.4,5,2,3,No,Yes,Good,High,Moderate,No,30,Low,High
+BEN-0008,47,Male,Primary,Unemployed,Medium,Livelihood,61.1,8,1,5,Yes,Yes,Good,Medium,Near,Yes,67,Medium,Low
+BEN-0009,25,Female,Secondary,Student,Medium,Financial Literacy,76.4,7,4,10,Yes,Yes,Good,High,Moderate,Yes,76,High,Low
+BEN-0010,20,Female,Tertiary,Unemployed,Low,Health,88.5,9,3,10,Yes,No,Good,Low,Near,Yes,86,High,Low
+BEN-0011,39,Male,Primary,Unemployed,Low,Financial Literacy,70.3,7,3,7,Yes,No,Poor,High,Moderate,Yes,69,Medium,Medium
+BEN-0012,59,Male,Secondary,Employed,Low,Tech Skills,72.5,9,3,7,Yes,Yes,Good,Low,Near,Yes,73,Medium,Low
+BEN-0013,49,Male,Secondary,Employed,Low,Livelihood,79.5,7,6,10,No,No,Poor,Low,Near,Yes,64,Medium,Low
+BEN-0014,50,Female,None,Self-employed,Medium,Tech Skills,50.1,2,4,5,No,Yes,Good,High,Moderate,No,24,Low,High
+BEN-0015,48,Male,Secondary,Unemployed,Low,Tech Skills,72.1,8,3,7,No,No,Poor,Low,Near,Yes,63,Medium,Low
+BEN-0016,51,Male,Secondary,Unemployed,Medium,Health,68.8,8,4,9,Yes,Yes,Good,Low,Moderate,Yes,73,Medium,Low
+BEN-0017,39,Female,Tertiary,Student,Medium,Financial Literacy,63.9,6,4,7,Yes,Yes,Poor,Medium,Moderate,Yes,62,Medium,Medium
+BEN-0018,21,Male,Tertiary,Student,Low,Livelihood,33.1,2,5,7,Yes,Yes,Poor,Medium,Moderate,No,29,Low,High
+BEN-0019,53,Male,Tertiary,Employed,Medium,Health,76.8,8,7,10,Yes,Yes,Good,Low,Near,Yes,70,Medium,Low
+BEN-0020,36,Female,Secondary,Unemployed,Low,Financial Literacy,56.3,5,4,6,Yes,No,Poor,Medium,Far,No,43,Low,High
+BEN-0021,38,Female,Secondary,Employed,Medium,Livelihood,60.3,6,4,8,Yes,Yes,Good,High,Moderate,No,51,Medium,High
+BEN-0022,32,Male,Secondary,Student,Medium,Health,90.6,9,3,9,Yes,Yes,Poor,High,Near,Yes,85,High,Low
+BEN-0023,24,Female,Tertiary,Unemployed,Medium,Health,50.7,3,6,7,No,Yes,Good,Low,Moderate,No,26,Low,High
+BEN-0024,57,Female,Secondary,Employed,Medium,Financial Literacy,60.1,4,1,3,Yes,No,Good,Medium,Moderate,Yes,54,Medium,Medium
+BEN-0025,51,Female,Tertiary,Employed,Medium,Financial Literacy,49.3,5,5,7,Yes,No,Good,High,Moderate,No,40,Low,High
+BEN-0026,44,Female,Primary,Student,High,Health,59.1,5,3,7,Yes,Yes,None,Low,Moderate,No,49,Low,High
+BEN-0027,34,Male,Tertiary,Employed,Low,Livelihood,90.4,9,4,10,Yes,Yes,Good,Low,Moderate,Yes,85,High,Low
+BEN-0028,53,Male,Primary,Self-employed,Medium,Tech Skills,83.7,6,4,9,Yes,Yes,Poor,Low,Far,Yes,74,Medium,Medium
+BEN-0029,40,Female,Primary,Employed,Medium,Livelihood,58.2,5,4,8,Yes,No,Good,Medium,Moderate,Yes,60,Medium,Medium
+BEN-0030,35,Male,Secondary,Student,Low,Livelihood,44.9,4,3,5,No,No,Good,Low,Far,No,29,Low,High
+BEN-0031,36,Male,None,Unemployed,Medium,Livelihood,49.8,5,4,7,Yes,Yes,Good,High,Moderate,No,43,Low,High
+BEN-0032,26,Female,None,Unemployed,Low,Tech Skills,54.3,3,1,3,No,No,None,High,Far,No,30,Low,High
+BEN-0033,20,Male,None,Employed,Low,Tech Skills,78.7,6,3,9,Yes,Yes,Poor,Low,Far,Yes,75,High,Medium
+BEN-0034,40,Female,Secondary,Self-employed,Low,Tech Skills,71.5,7,4,8,Yes,No,Good,Medium,Near,Yes,69,Medium,Low
+BEN-0035,55,Male,Secondary,Self-employed,Low,Health,56.5,6,3,7,Yes,Yes,Poor,Low,Near,Yes,62,Medium,Medium
+BEN-0036,18,Male,None,Employed,Medium,Financial Literacy,57.7,6,1,5,Yes,Yes,Good,Low,Moderate,No,50,Medium,Medium
+BEN-0037,54,Male,Secondary,Employed,Low,Health,68.4,5,4,8,Yes,Yes,Good,High,Moderate,Yes,64,Medium,Medium
+BEN-0038,53,Female,Tertiary,Self-employed,Low,Tech Skills,65.7,6,5,9,No,Yes,Poor,Medium,Moderate,Yes,57,Medium,Medium
+BEN-0039,28,Male,Primary,Student,Low,Health,33.1,5,2,4,Yes,No,Good,High,Moderate,No,35,Low,High
+BEN-0040,44,Female,Primary,Employed,Low,Tech Skills,50.5,4,3,5,No,Yes,Good,Medium,Far,No,31,Low,High
+BEN-0041,23,Female,Tertiary,Unemployed,Medium,Health,94.7,7,4,8,Yes,No,Poor,Low,Near,Yes,77,High,Low
+BEN-0042,50,Female,Tertiary,Student,Medium,Financial Literacy,65.0,7,4,8,Yes,No,Good,Medium,Moderate,Yes,67,Medium,Medium
+BEN-0043,47,Male,Secondary,Student,Low,Livelihood,92.9,10,3,7,Yes,Yes,None,Low,Near,Yes,83,High,Low
+BEN-0044,31,Female,Tertiary,Student,Low,Health,66.1,4,4,7,Yes,No,Poor,High,Moderate,No,47,Low,High
+BEN-0045,19,Male,Primary,Self-employed,Low,Livelihood,56.8,6,2,6,Yes,Yes,Poor,Medium,Near,No,50,Medium,Medium
+BEN-0046,59,Male,Secondary,Unemployed,Low,Livelihood,53.9,4,4,6,No,Yes,Poor,Medium,Moderate,No,32,Low,High
+BEN-0047,36,Female,Secondary,Unemployed,Low,Tech Skills,52.2,4,4,5,No,Yes,None,Medium,Moderate,No,29,Low,High
+BEN-0048,56,Female,Primary,Unemployed,Low,Financial Literacy,49.7,4,5,7,No,Yes,Good,Medium,Moderate,No,30,Low,High
+BEN-0049,46,Female,Secondary,Unemployed,Low,Tech Skills,43.4,6,2,5,Yes,No,Poor,High,Moderate,No,43,Low,High
+BEN-0050,51,Male,Secondary,Unemployed,Low,Health,88.1,7,4,7,No,Yes,Poor,Low,Near,Yes,64,Medium,Low
+BEN-0051,50,Male,Secondary,Employed,Low,Tech Skills,58.3,8,4,8,Yes,Yes,None,Low,Near,Yes,66,Medium,Low
+BEN-0052,24,Female,Secondary,Unemployed,Low,Health,87.1,7,5,10,No,Yes,Good,Low,Near,Yes,69,Medium,Low
+BEN-0053,32,Male,Secondary,Student,Medium,Livelihood,43.9,3,5,6,No,Yes,Poor,Medium,Far,No,24,Low,High
+BEN-0054,37,Female,Primary,Employed,Medium,Livelihood,45.6,3,3,5,No,No,Poor,Medium,Far,No,27,Low,High
+BEN-0055,38,Male,Primary,Unemployed,Low,Livelihood,79.9,4,3,7,No,Yes,Good,Low,Near,No,46,Low,Medium
+BEN-0056,17,Male,Secondary,Student,Medium,Financial Literacy,46.6,4,3,5,No,No,None,Medium,Near,No,29,Low,High
+BEN-0057,40,Male,Primary,Student,Medium,Financial Literacy,80.0,10,3,7,Yes,Yes,Good,Medium,Moderate,Yes,78,High,Low
+BEN-0058,22,Male,Primary,Student,Low,Livelihood,34.3,3,1,2,No,No,Good,Low,Moderate,No,21,Low,High
+BEN-0059,49,Male,Primary,Self-employed,Low,Health,72.2,7,4,5,Yes,Yes,Poor,High,Near,Yes,62,Medium,Low
+BEN-0060,46,Female,Primary,Student,Low,Health,33.4,2,3,3,No,Yes,Good,Medium,Near,No,16,Low,High
+BEN-0061,57,Female,Tertiary,Employed,Medium,Financial Literacy,64.8,5,5,8,No,Yes,Good,Medium,Near,No,40,Low,Medium
+BEN-0062,49,Female,Secondary,Unemployed,Low,Tech Skills,89.0,10,4,9,Yes,Yes,Good,Medium,Near,Yes,84,High,Low
+BEN-0063,32,Female,Tertiary,Student,Medium,Tech Skills,81.7,10,5,10,Yes,No,Good,Medium,Near,Yes,81,High,Low
+BEN-0064,59,Male,Primary,Unemployed,Low,Health,47.8,6,4,5,Yes,Yes,Poor,High,Near,No,39,Low,High
+BEN-0065,34,Male,Secondary,Employed,Low,Financial Literacy,46.6,6,7,8,Yes,Yes,None,Medium,Moderate,No,39,Low,High
+BEN-0066,30,Male,Secondary,Unemployed,High,Tech Skills,53.4,6,5,10,Yes,No,Poor,Medium,Moderate,Yes,63,Medium,Medium
+BEN-0067,56,Female,Secondary,Unemployed,Low,Health,64.6,5,3,5,No,Yes,Good,High,Near,No,38,Low,High
+BEN-0068,32,Male,Tertiary,Unemployed,Medium,Health,32.6,2,6,8,Yes,Yes,Poor,High,Moderate,No,28,Low,High
+BEN-0069,19,Female,Tertiary,Employed,High,Tech Skills,43.8,1,6,6,No,No,None,High,Moderate,No,17,Low,High
+BEN-0070,37,Female,Tertiary,Self-employed,Medium,Livelihood,75.4,6,4,7,Yes,Yes,Poor,Low,Moderate,Yes,66,Medium,Low
+BEN-0071,51,Male,Primary,Self-employed,Low,Tech Skills,60.0,6,2,6,Yes,No,Good,Low,Far,Yes,63,Medium,Medium
+BEN-0072,24,Male,Primary,Unemployed,Medium,Financial Literacy,84.4,8,3,6,Yes,Yes,Good,Medium,Near,Yes,73,Medium,Low
+BEN-0073,36,Male,Secondary,Self-employed,Low,Livelihood,45.1,1,5,6,No,No,None,Medium,Far,No,20,Low,High
+BEN-0074,21,Female,Primary,Employed,Low,Tech Skills,55.4,6,1,5,Yes,Yes,None,Medium,Moderate,Yes,61,Medium,Medium
+BEN-0075,46,Male,Secondary,Self-employed,Medium,Livelihood,34.9,3,3,5,Yes,No,Good,High,Moderate,No,31,Low,High
+BEN-0076,37,Female,Secondary,Self-employed,Medium,Financial Literacy,73.9,6,5,10,Yes,Yes,Poor,Medium,Near,Yes,70,Medium,Low
+BEN-0077,30,Male,Secondary,Employed,Low,Financial Literacy,50.7,3,4,6,No,No,Good,Medium,Near,No,29,Low,High
+BEN-0078,26,Male,Tertiary,Student,Low,Health,68.9,6,6,9,Yes,Yes,Good,Medium,Near,Yes,64,Medium,Medium
+BEN-0079,41,Female,Secondary,Self-employed,Medium,Health,56.7,4,3,5,No,No,Poor,Low,Far,No,33,Low,High
+BEN-0080,46,Female,None,Self-employed,Medium,Livelihood,77.8,7,4,7,No,Yes,Poor,Medium,Moderate,Yes,61,Medium,Medium
+BEN-0081,58,Female,None,Self-employed,Low,Livelihood,61.5,2,1,4,No,Yes,Good,High,Near,No,33,Low,High
+BEN-0082,35,Male,Secondary,Student,Medium,Livelihood,66.8,4,2,6,Yes,No,None,Medium,Moderate,Yes,61,Medium,Medium
+BEN-0083,23,Female,Secondary,Employed,Low,Livelihood,45.8,4,4,4,Yes,Yes,Poor,High,Near,No,32,Low,High
+BEN-0084,53,Male,Primary,Self-employed,Low,Health,80.4,8,2,9,Yes,Yes,Good,Medium,Near,Yes,82,High,Low
+BEN-0085,44,Male,Secondary,Student,Medium,Livelihood,56.2,6,4,8,Yes,No,Poor,High,Moderate,No,50,Medium,High
+BEN-0086,47,Female,Secondary,Student,High,Tech Skills,79.2,6,4,7,No,Yes,Poor,Low,Moderate,Yes,59,Medium,Medium
+BEN-0087,20,Female,Tertiary,Unemployed,Low,Livelihood,53.4,4,5,8,Yes,Yes,Poor,High,Moderate,No,42,Low,High
+BEN-0088,30,Male,Secondary,Student,Low,Health,53.6,5,3,7,Yes,Yes,None,High,Moderate,No,47,Low,High
+BEN-0089,50,Female,Secondary,Employed,Low,Tech Skills,85.8,8,4,9,Yes,Yes,Poor,Low,Moderate,Yes,79,High,Low
+BEN-0090,53,Female,Primary,Student,Medium,Livelihood,53.7,6,2,4,No,Yes,Good,Medium,Far,No,36,Low,High
+BEN-0091,35,Male,Secondary,Employed,Low,Livelihood,55.5,5,5,9,Yes,Yes,Good,High,Near,No,47,Low,Medium
+BEN-0092,52,Male,Primary,Student,Low,Financial Literacy,97.7,8,3,8,No,Yes,Poor,Low,Moderate,Yes,75,High,Low
+BEN-0093,53,Male,Secondary,Self-employed,High,Tech Skills,41.9,7,3,7,Yes,Yes,None,High,Moderate,Yes,59,Medium,High
+BEN-0094,33,Female,Secondary,Unemployed,Low,Tech Skills,61.1,4,2,4,No,Yes,Good,High,Near,No,34,Low,High
+BEN-0095,56,Female,None,Unemployed,Low,Livelihood,66.9,5,2,3,No,Yes,Good,High,Near,No,36,Low,High
+BEN-0096,28,Female,None,Unemployed,Low,Tech Skills,75.7,8,1,7,Yes,Yes,Poor,Medium,Near,Yes,77,High,Low
+BEN-0097,26,Female,Primary,Self-employed,Medium,Tech Skills,74.3,8,1,6,Yes,Yes,Good,Medium,Near,Yes,75,High,Low
+BEN-0098,46,Female,Tertiary,Student,Low,Financial Literacy,63.4,6,6,9,Yes,Yes,Good,High,Moderate,No,50,Medium,High
+BEN-0099,44,Female,Secondary,Unemployed,Low,Tech Skills,60.7,6,2,5,Yes,No,None,Medium,Near,No,49,Low,High
+BEN-0100,22,Female,Primary,Employed,Low,Financial Literacy,55.4,6,4,7,Yes,Yes,Poor,Low,Moderate,Yes,59,Medium,Medium
+BEN-0101,53,Female,Tertiary,Unemployed,Medium,Tech Skills,93.1,7,5,8,No,Yes,None,Low,Near,Yes,66,Medium,Low
+BEN-0102,24,Female,Secondary,Unemployed,Medium,Livelihood,53.9,4,4,6,No,Yes,Poor,High,Near,No,32,Low,High
+BEN-0103,52,Male,Secondary,Self-employed,Low,Livelihood,85.4,10,3,10,Yes,Yes,Good,Medium,Near,Yes,87,High,Low
+BEN-0104,16,Male,Tertiary,Student,Low,Livelihood,63.3,8,6,10,Yes,No,None,Low,Near,Yes,68,Medium,Medium
+BEN-0105,51,Female,None,Unemployed,Medium,Financial Literacy,55.0,6,2,6,Yes,No,Good,Medium,Far,Yes,61,Medium,Medium
+BEN-0106,51,Female,Primary,Self-employed,Low,Tech Skills,51.6,5,2,3,No,No,Good,High,Near,No,31,Low,High
+BEN-0107,51,Female,Secondary,Unemployed,Low,Financial Literacy,46.3,4,4,5,Yes,Yes,None,Medium,Near,No,35,Low,High
+BEN-0108,45,Male,Primary,Self-employed,Low,Livelihood,54.8,3,1,2,No,Yes,Poor,High,Near,No,28,Low,High
+BEN-0109,37,Female,Secondary,Unemployed,Low,Financial Literacy,47.3,4,2,4,No,Yes,None,High,Near,No,30,Low,High
+BEN-0110,47,Female,Primary,Student,Low,Financial Literacy,82.4,9,2,5,Yes,Yes,Good,High,Moderate,Yes,74,Medium,Low
+BEN-0111,28,Female,Primary,Self-employed,Low,Financial Literacy,40.2,3,3,5,Yes,Yes,None,High,Moderate,No,33,Low,High
+BEN-0112,51,Female,Primary,Unemployed,Low,Financial Literacy,67.9,6,3,6,Yes,Yes,Poor,Low,Near,Yes,63,Medium,Medium
+BEN-0113,41,Female,Secondary,Student,Low,Financial Literacy,45.4,6,5,8,No,Yes,Poor,Medium,Moderate,No,35,Low,High
+BEN-0114,36,Female,Primary,Self-employed,Medium,Health,83.2,8,2,8,Yes,No,None,Low,Moderate,Yes,80,High,Medium
+BEN-0115,38,Female,Primary,Employed,Low,Tech Skills,36.8,5,3,5,No,Yes,Good,High,Far,No,28,Low,High
+BEN-0116,41,Male,Tertiary,Employed,Low,Financial Literacy,69.9,6,5,8,No,Yes,Poor,Low,Moderate,Yes,56,Medium,Medium
+BEN-0117,17,Male,Secondary,Student,Medium,Health,72.6,6,3,5,No,No,Poor,Medium,Near,Yes,54,Medium,Medium
+BEN-0118,22,Male,Secondary,Unemployed,Low,Livelihood,55.0,4,4,8,Yes,No,Poor,High,Moderate,No,45,Low,High
+BEN-0119,27,Female,None,Employed,Medium,Financial Literacy,39.7,5,2,5,Yes,Yes,None,Low,Far,No,39,Low,High
+BEN-0120,21,Male,Secondary,Unemployed,Low,Health,32.9,4,3,5,No,Yes,Poor,High,Moderate,No,25,Low,High
+BEN-0121,35,Female,Primary,Student,Medium,Livelihood,80.0,6,3,7,Yes,Yes,Good,Low,Far,Yes,70,Medium,Low
+BEN-0122,46,Female,Secondary,Unemployed,Low,Financial Literacy,37.4,2,4,5,No,Yes,Good,Medium,Far,No,20,Low,High
+BEN-0123,45,Male,Primary,Unemployed,Low,Livelihood,73.5,8,3,7,Yes,Yes,None,Medium,Near,Yes,72,Medium,Low
+BEN-0124,37,Female,Tertiary,Self-employed,Low,Tech Skills,64.6,6,5,10,Yes,Yes,None,Medium,Moderate,No,55,Medium,High
+BEN-0125,54,Female,Tertiary,Unemployed,Low,Livelihood,59.3,4,4,6,No,Yes,None,Medium,Moderate,No,34,Low,High
+BEN-0126,41,Male,Primary,Self-employed,Low,Tech Skills,72.6,8,3,6,Yes,Yes,Good,High,Moderate,Yes,69,Medium,Low
+BEN-0127,19,Male,Primary,Unemployed,Medium,Financial Literacy,58.9,7,2,7,Yes,Yes,Good,Medium,Moderate,Yes,67,Medium,Low
+BEN-0128,50,Male,Primary,Self-employed,Medium,Health,41.3,4,2,6,Yes,No,Poor,Medium,Far,No,40,Low,High
+BEN-0129,41,Female,Secondary,Student,Low,Financial Literacy,71.0,6,4,9,Yes,Yes,Poor,High,Moderate,Yes,69,Medium,Medium
+BEN-0130,44,Female,Primary,Employed,Medium,Financial Literacy,48.2,1,4,6,No,Yes,Good,High,Moderate,No,24,Low,High
+BEN-0131,41,Male,Tertiary,Self-employed,Medium,Financial Literacy,37.5,3,5,8,Yes,Yes,Poor,Low,Near,No,35,Low,High
+BEN-0132,40,Female,Secondary,Unemployed,Medium,Tech Skills,71.1,7,3,6,Yes,No,Good,High,Moderate,Yes,66,Medium,Medium
+BEN-0133,20,Male,Tertiary,Employed,Medium,Livelihood,48.5,5,4,8,Yes,Yes,Poor,Low,Far,No,45,Low,High
+BEN-0134,41,Female,Secondary,Employed,Medium,Financial Literacy,65.5,4,5,8,No,No,Good,Medium,Moderate,Yes,50,Medium,Medium
+BEN-0135,51,Female,Tertiary,Student,Low,Tech Skills,96.5,8,3,8,Yes,Yes,Good,Medium,Near,Yes,82,High,Low
+BEN-0136,29,Female,None,Employed,Medium,Livelihood,49.2,2,3,4,No,Yes,Good,High,Far,No,24,Low,High
+BEN-0137,43,Male,Secondary,Unemployed,Medium,Financial Literacy,63.9,6,2,6,No,Yes,None,Low,Far,Yes,56,Medium,Medium
+BEN-0138,17,Female,Secondary,Employed,Low,Livelihood,73.2,4,3,7,Yes,Yes,Poor,Low,Moderate,Yes,64,Medium,Low
+BEN-0139,31,Female,Tertiary,Unemployed,Low,Livelihood,71.2,4,4,6,No,No,None,High,Near,No,38,Low,High
+BEN-0140,35,Female,Secondary,Unemployed,Low,Livelihood,52.1,2,6,9,No,Yes,Good,Low,Moderate,No,30,Low,High
+BEN-0141,60,Female,Tertiary,Unemployed,High,Livelihood,76.9,8,7,10,Yes,Yes,Good,Medium,Near,Yes,70,Medium,Low
+BEN-0142,25,Female,Primary,Unemployed,Low,Financial Literacy,80.4,5,4,8,Yes,Yes,Good,High,Near,Yes,68,Medium,Medium
+BEN-0143,28,Male,Tertiary,Employed,Medium,Health,55.3,4,5,8,No,Yes,Poor,Medium,Moderate,No,35,Low,High
+BEN-0144,34,Female,Secondary,Student,Medium,Tech Skills,75.1,8,2,6,No,Yes,Good,Low,Far,Yes,64,Medium,Low
+BEN-0145,60,Male,Secondary,Unemployed,High,Livelihood,57.0,7,4,7,No,Yes,Poor,Medium,Near,Yes,53,Medium,Medium
+BEN-0146,54,Male,Tertiary,Student,Low,Tech Skills,69.0,3,4,7,No,No,Poor,High,Far,No,38,Low,High
+BEN-0147,17,Female,Secondary,Employed,Medium,Livelihood,80.7,8,3,8,Yes,No,None,Medium,Far,Yes,77,High,Medium
+BEN-0148,26,Female,Secondary,Employed,Medium,Health,71.9,4,4,7,No,No,Good,Low,Near,Yes,53,Medium,Low
+BEN-0149,52,Male,Secondary,Unemployed,Low,Tech Skills,74.7,4,4,7,No,Yes,Poor,Low,Near,Yes,54,Medium,Low
+BEN-0150,18,Female,Primary,Unemployed,Medium,Tech Skills,88.7,8,4,8,Yes,Yes,Good,Medium,Moderate,Yes,77,High,Low
+BEN-0151,54,Female,Secondary,Unemployed,Low,Tech Skills,49.4,6,2,5,Yes,Yes,Good,High,Moderate,Yes,57,Medium,High
+BEN-0152,28,Male,Primary,Self-employed,Medium,Health,53.6,6,3,7,Yes,Yes,Poor,Medium,Near,Yes,61,Medium,Medium
+BEN-0153,57,Male,Primary,Unemployed,Low,Health,79.6,5,2,4,No,Yes,Poor,Low,Moderate,Yes,55,Medium,Medium
+BEN-0154,29,Male,Tertiary,Unemployed,Low,Livelihood,70.8,8,5,10,Yes,Yes,Poor,Medium,Moderate,Yes,73,Medium,Low
+BEN-0155,35,Female,Secondary,Student,Low,Tech Skills,63.8,2,4,6,No,Yes,Good,Low,Moderate,No,31,Low,High
+BEN-0156,45,Male,Secondary,Employed,Low,Health,67.2,6,3,7,Yes,Yes,None,Low,Moderate,Yes,66,Medium,Medium
+BEN-0157,21,Male,Secondary,Unemployed,Low,Health,24.6,1,4,5,Yes,No,None,High,Near,No,21,Low,High
+BEN-0158,41,Female,Secondary,Unemployed,Medium,Tech Skills,65.3,5,4,5,No,Yes,Good,Medium,Near,Yes,47,Low,Medium
+BEN-0159,38,Male,Secondary,Unemployed,Low,Health,61.5,6,3,6,Yes,Yes,None,Low,Near,Yes,61,Medium,Medium
+BEN-0160,51,Female,Tertiary,Employed,Low,Financial Literacy,67.9,5,5,7,No,Yes,Good,Medium,Far,Yes,51,Medium,Medium
+BEN-0161,60,Female,Tertiary,Self-employed,Medium,Livelihood,76.9,7,5,10,Yes,Yes,Poor,Low,Far,Yes,73,Medium,Low
+BEN-0162,45,Female,Secondary,Self-employed,Medium,Health,62.1,5,3,6,No,No,None,Low,Moderate,No,39,Low,High
+BEN-0163,34,Female,Secondary,Employed,Low,Financial Literacy,77.5,8,4,9,Yes,Yes,Poor,Medium,Near,Yes,76,High,Low
+BEN-0164,34,Female,Secondary,Student,High,Health,33.0,3,4,5,No,No,Poor,Medium,Moderate,No,20,Low,High
+BEN-0165,34,Male,Secondary,Student,Low,Tech Skills,66.3,4,3,5,No,No,Good,High,Near,No,36,Low,High
+BEN-0166,52,Male,Secondary,Unemployed,Medium,Livelihood,74.8,7,6,8,Yes,Yes,Poor,High,Near,Yes,65,Medium,Low
+BEN-0167,30,Female,Secondary,Self-employed,Low,Tech Skills,93.4,10,4,10,Yes,Yes,Poor,Low,Near,Yes,88,High,Low
+BEN-0168,23,Male,Secondary,Student,Medium,Livelihood,87.7,7,4,10,Yes,Yes,Good,High,Far,Yes,80,High,Low
+BEN-0169,31,Male,Secondary,Self-employed,High,Health,44.3,3,4,6,No,Yes,Good,Medium,Near,No,27,Low,High
+BEN-0170,17,Female,Secondary,Self-employed,Medium,Tech Skills,56.6,6,3,7,No,Yes,Poor,Low,Moderate,No,42,Low,Medium
+BEN-0171,20,Female,Secondary,Employed,Low,Tech Skills,38.6,2,4,6,Yes,No,Poor,High,Far,No,31,Low,High
+BEN-0172,20,Female,Primary,Unemployed,Medium,Tech Skills,73.4,10,2,8,Yes,Yes,Poor,Low,Moderate,Yes,81,High,Low
+BEN-0173,50,Female,Primary,Student,Low,Livelihood,55.2,2,2,6,No,No,None,Medium,Near,No,33,Low,High
+BEN-0174,48,Male,Secondary,Employed,Medium,Health,49.7,4,4,5,Yes,Yes,Poor,High,Far,No,36,Low,High
+BEN-0175,47,Female,Secondary,Unemployed,Medium,Livelihood,77.4,5,3,6,No,No,Good,Low,Moderate,Yes,57,Medium,Medium
+BEN-0176,36,Female,Primary,Self-employed,High,Livelihood,50.6,7,2,4,Yes,Yes,Good,High,Moderate,Yes,57,Medium,Medium
+BEN-0177,48,Female,Secondary,Employed,Low,Financial Literacy,47.4,3,3,7,No,Yes,Poor,Low,Moderate,No,33,Low,High
+BEN-0178,23,Female,Secondary,Unemployed,Low,Tech Skills,29.7,1,7,8,No,Yes,Poor,High,Far,No,15,Low,High
+BEN-0179,56,Male,Primary,Self-employed,Low,Tech Skills,66.0,6,2,7,Yes,Yes,Poor,Low,Moderate,Yes,68,Medium,Medium
+BEN-0180,38,Female,Tertiary,Unemployed,Low,Tech Skills,49.8,5,3,5,Yes,No,Poor,Low,Moderate,Yes,52,Medium,Medium
+BEN-0181,58,Female,Tertiary,Unemployed,Low,Livelihood,66.3,6,3,6,Yes,Yes,Poor,Medium,Moderate,Yes,63,Medium,Medium
+BEN-0182,22,Female,Secondary,Self-employed,Low,Tech Skills,63.7,6,5,7,Yes,Yes,Poor,High,Near,Yes,59,Medium,Medium
+BEN-0183,38,Female,Secondary,Unemployed,Medium,Livelihood,60.0,1,5,7,Yes,Yes,Poor,Low,Moderate,No,36,Low,High
+BEN-0184,47,Male,None,Employed,Low,Financial Literacy,74.2,5,1,5,No,Yes,Good,High,Near,Yes,58,Medium,Medium
+BEN-0185,38,Female,Tertiary,Employed,Low,Tech Skills,66.2,5,6,9,No,Yes,Poor,Low,Near,Yes,53,Medium,Medium
+BEN-0186,36,Female,Secondary,Self-employed,Low,Financial Literacy,86.9,9,5,10,Yes,Yes,Poor,Medium,Near,Yes,81,High,Low
+BEN-0187,23,Female,Tertiary,Unemployed,Medium,Tech Skills,65.3,7,5,8,No,Yes,Good,Medium,Near,No,44,Low,Medium
+BEN-0188,33,Male,Secondary,Unemployed,Medium,Livelihood,75.7,7,4,7,Yes,Yes,Poor,Low,Near,Yes,68,Medium,Low
+BEN-0189,26,Male,None,Employed,Low,Health,44.1,4,2,3,No,Yes,Poor,High,Moderate,No,26,Low,High
+BEN-0190,29,Male,None,Unemployed,Low,Livelihood,67.9,5,3,6,Yes,No,Poor,Medium,Near,Yes,61,Medium,Medium
+BEN-0191,46,Male,Secondary,Self-employed,Low,Livelihood,73.0,7,4,7,No,Yes,Poor,Medium,Near,Yes,59,Medium,Low
+BEN-0192,44,Male,Secondary,Unemployed,Low,Livelihood,49.2,3,3,5,No,Yes,Good,Medium,Far,No,28,Low,High
+BEN-0193,43,Female,None,Self-employed,Low,Tech Skills,62.3,3,2,4,No,Yes,Good,Medium,Far,No,33,Low,High
+BEN-0194,32,Female,Secondary,Unemployed,Low,Livelihood,51.6,4,6,8,No,Yes,Good,Medium,Moderate,No,31,Low,Medium
+BEN-0195,59,Female,Tertiary,Unemployed,Medium,Tech Skills,81.6,9,5,10,Yes,Yes,Good,High,Near,Yes,79,High,Low
+BEN-0196,19,Female,Secondary,Self-employed,Low,Livelihood,54.9,4,5,7,No,Yes,Poor,Medium,Near,No,32,Low,High
+BEN-0197,31,Male,Secondary,Unemployed,Medium,Health,79.9,10,5,10,Yes,Yes,None,Medium,Near,Yes,80,High,Low
+BEN-0198,21,Female,None,Unemployed,Low,Tech Skills,63.9,4,2,4,No,Yes,Poor,Medium,Near,No,35,Low,High
+BEN-0199,31,Male,Tertiary,Self-employed,High,Tech Skills,85.3,10,5,10,Yes,Yes,Good,Medium,Far,Yes,82,High,Low
+BEN-0200,59,Male,Secondary,Unemployed,High,Tech Skills,51.8,5,5,8,Yes,No,Good,Medium,Moderate,Yes,56,Medium,Medium
+BEN-0201,32,Female,Tertiary,Unemployed,Medium,Tech Skills,56.3,6,6,10,Yes,Yes,Good,Medium,Near,Yes,62,Medium,Medium
+BEN-0202,56,Male,Secondary,Self-employed,Low,Livelihood,50.4,5,4,6,Yes,Yes,Poor,Medium,Far,No,41,Low,High
+BEN-0203,38,Male,Secondary,Employed,Low,Tech Skills,37.6,3,3,3,No,Yes,Good,High,Moderate,No,19,Low,High
+BEN-0204,47,Male,Primary,Unemployed,Medium,Financial Literacy,37.6,2,3,5,No,Yes,Poor,High,Near,No,22,Low,High
+BEN-0205,36,Female,Primary,Employed,Medium,Health,56.7,3,3,4,No,No,Poor,High,Moderate,No,28,Low,High
+BEN-0206,27,Female,Secondary,Unemployed,Low,Livelihood,65.9,7,4,8,Yes,Yes,Poor,High,Near,Yes,67,Medium,Medium
+BEN-0207,50,Female,Secondary,Unemployed,Low,Livelihood,48.3,6,7,10,No,Yes,Good,Medium,Far,No,36,Low,High
+BEN-0208,59,Female,Secondary,Student,Low,Tech Skills,65.6,5,2,5,Yes,Yes,Good,High,Near,Yes,60,Medium,Medium
+BEN-0209,27,Female,Tertiary,Employed,Medium,Financial Literacy,62.6,4,6,8,Yes,Yes,Poor,Low,Moderate,Yes,55,Medium,Medium
+BEN-0210,51,Male,Tertiary,Student,Medium,Livelihood,82.1,7,4,7,No,No,Poor,Medium,Near,Yes,62,Medium,Medium
+BEN-0211,27,Male,Tertiary,Unemployed,Medium,Livelihood,57.7,5,5,9,Yes,Yes,Good,Low,Far,Yes,60,Medium,Medium
+BEN-0212,48,Female,Primary,Unemployed,Medium,Tech Skills,44.5,5,5,8,Yes,No,None,Low,Moderate,No,41,Low,High
+BEN-0213,51,Female,Secondary,Unemployed,Low,Tech Skills,72.1,7,3,8,Yes,Yes,Poor,High,Moderate,Yes,72,Medium,Medium
+BEN-0214,36,Female,Tertiary,Student,Low,Livelihood,64.0,5,4,5,Yes,No,Good,High,Near,No,43,Low,High
+BEN-0215,49,Female,Secondary,Unemployed,Low,Tech Skills,83.5,6,4,9,No,Yes,Good,Medium,Far,Yes,66,Medium,Medium
+BEN-0216,28,Male,Primary,Unemployed,Medium,Livelihood,68.6,6,2,8,Yes,Yes,Good,Low,Moderate,Yes,71,Medium,Medium
+BEN-0217,19,Female,Tertiary,Self-employed,Low,Tech Skills,84.8,10,6,10,Yes,No,Good,Medium,Near,Yes,80,High,Low
+BEN-0218,20,Female,Secondary,Student,Low,Livelihood,70.2,5,3,8,No,Yes,Good,Medium,Far,No,47,Low,Medium
+BEN-0219,36,Male,Secondary,Unemployed,Low,Health,58.7,4,5,8,Yes,Yes,Poor,High,Near,No,44,Low,High
+BEN-0220,56,Female,Tertiary,Self-employed,Low,Health,47.6,1,4,5,No,No,Good,High,Near,No,21,Low,High
+BEN-0221,21,Female,Secondary,Unemployed,Low,Livelihood,64.4,5,2,5,No,Yes,None,Medium,Moderate,No,40,Low,High
+BEN-0222,36,Male,Secondary,Employed,Low,Livelihood,67.0,4,4,6,No,No,None,Low,Near,Yes,48,Low,Medium
+BEN-0223,47,Male,Secondary,Unemployed,Low,Livelihood,47.3,2,2,3,No,Yes,Good,Low,Moderate,No,23,Low,High
+BEN-0224,25,Male,Secondary,Employed,Medium,Livelihood,61.2,7,6,10,Yes,No,Good,Low,Near,Yes,65,Medium,Low
+BEN-0225,48,Male,Primary,Unemployed,Low,Tech Skills,23.5,3,1,3,No,No,Poor,Medium,Near,No,19,Low,High
+BEN-0226,29,Female,Tertiary,Student,Low,Tech Skills,80.3,7,4,7,Yes,Yes,None,Low,Near,Yes,70,Medium,Low
+BEN-0227,52,Male,Tertiary,Employed,Low,Health,68.3,7,5,10,Yes,Yes,None,Low,Near,Yes,70,Medium,Low
+BEN-0228,42,Male,Primary,Self-employed,Medium,Tech Skills,56.7,5,2,4,No,Yes,Good,Low,Far,No,35,Low,Medium
+BEN-0229,40,Male,Primary,Self-employed,Low,Health,52.3,6,1,5,Yes,Yes,Good,Low,Moderate,Yes,60,Medium,Medium
+BEN-0230,23,Male,Tertiary,Student,Medium,Livelihood,37.6,3,7,9,No,No,Good,High,Moderate,No,24,Low,High
+BEN-0231,36,Male,None,Student,High,Health,60.3,1,1,4,No,Yes,Poor,Low,Near,No,31,Low,High
+BEN-0232,54,Male,Secondary,Student,Medium,Health,42.6,2,4,7,No,Yes,Poor,High,Moderate,No,26,Low,High
+BEN-0233,16,Female,Secondary,Self-employed,Low,Health,77.6,8,4,8,Yes,Yes,Poor,Low,Near,Yes,73,Medium,Low
+BEN-0234,50,Male,Secondary,Unemployed,Medium,Health,84.2,7,5,9,Yes,Yes,Poor,Low,Near,Yes,73,Medium,Low
+BEN-0235,38,Female,Primary,Employed,Low,Health,94.8,8,3,7,No,No,Good,Low,Moderate,Yes,71,Medium,Low
+BEN-0236,48,Female,Secondary,Unemployed,Low,Financial Literacy,60.7,6,3,5,Yes,Yes,Poor,High,Moderate,No,46,Low,High
+BEN-0237,45,Male,Secondary,Unemployed,Low,Tech Skills,91.6,9,4,8,Yes,Yes,Good,Low,Moderate,Yes,80,High,Low
+BEN-0238,35,Male,Secondary,Employed,Low,Financial Literacy,34.4,4,4,7,No,No,Poor,Medium,Far,No,28,Low,High
+BEN-0239,29,Male,None,Student,Low,Livelihood,26.6,3,3,3,No,No,Poor,Low,Far,No,15,Low,High
+BEN-0240,44,Female,Secondary,Employed,Low,Financial Literacy,52.1,3,3,4,No,Yes,Poor,High,Near,No,27,Low,High
+BEN-0241,22,Male,Secondary,Self-employed,Low,Financial Literacy,54.6,5,6,9,Yes,No,Good,Low,Near,No,45,Low,Medium
+BEN-0242,42,Male,Primary,Unemployed,Low,Tech Skills,72.2,3,2,6,Yes,Yes,Poor,Medium,Near,Yes,61,Medium,Medium
+BEN-0243,20,Female,Primary,Employed,Low,Health,37.1,2,3,5,No,No,Poor,High,Moderate,No,22,Low,High
+BEN-0244,45,Female,Primary,Employed,High,Tech Skills,40.6,3,2,5,Yes,Yes,Good,Low,Far,No,36,Low,High
+BEN-0245,44,Female,Secondary,Unemployed,Low,Livelihood,92.3,9,3,8,Yes,Yes,Good,Low,Far,Yes,83,High,Low
+BEN-0246,19,Male,Primary,Unemployed,Medium,Financial Literacy,58.5,5,2,5,Yes,Yes,Poor,High,Near,Yes,58,Medium,Medium
+BEN-0247,50,Female,Tertiary,Employed,Low,Tech Skills,45.1,6,4,9,Yes,Yes,Good,Low,Far,No,48,Low,High
+BEN-0248,34,Male,Secondary,Unemployed,Low,Tech Skills,88.6,10,4,8,Yes,Yes,Good,Low,Moderate,Yes,81,High,Low
+BEN-0249,51,Female,Tertiary,Employed,Low,Livelihood,53.8,5,4,8,Yes,Yes,Good,Medium,Far,No,47,Low,High
+BEN-0250,17,Male,Tertiary,Unemployed,Low,Financial Literacy,82.3,9,6,10,No,Yes,Good,Low,Moderate,Yes,69,Medium,Low
+BEN-0251,24,Female,Primary,Unemployed,Low,Financial Literacy,60.7,6,2,5,Yes,Yes,Good,High,Near,Yes,61,Medium,Medium
+BEN-0252,38,Male,Secondary,Unemployed,Low,Livelihood,55.4,3,3,5,No,Yes,Poor,Medium,Near,No,30,Low,High
+BEN-0253,24,Female,Tertiary,Unemployed,Low,Financial Literacy,68.8,6,5,10,Yes,Yes,Good,Medium,Far,No,57,Medium,High
+BEN-0254,30,Female,Secondary,Employed,Low,Financial Literacy,66.3,5,5,9,No,No,Poor,Low,Moderate,Yes,55,Medium,Medium
+BEN-0255,45,Male,Secondary,Employed,Low,Health,83.8,9,4,8,Yes,No,Good,Medium,Near,Yes,77,High,Low
+BEN-0256,22,Male,Secondary,Unemployed,Low,Health,75.7,6,4,8,Yes,Yes,Good,Medium,Near,Yes,68,Medium,Low
+BEN-0257,46,Male,None,Student,Low,Livelihood,88.4,8,1,5,Yes,Yes,Good,Low,Near,Yes,77,High,Low
+BEN-0258,20,Female,Secondary,Self-employed,Low,Financial Literacy,63.4,5,3,6,Yes,Yes,Poor,High,Far,No,48,Low,High
+BEN-0259,23,Female,Tertiary,Self-employed,Low,Tech Skills,70.8,6,4,9,Yes,Yes,None,Medium,Near,Yes,69,Medium,Medium
+BEN-0260,42,Female,Tertiary,Unemployed,Low,Financial Literacy,51.0,4,6,6,No,No,Poor,High,Near,No,26,Low,High
+BEN-0261,51,Female,None,Unemployed,Low,Health,46.8,4,2,4,No,Yes,Good,Low,Moderate,No,29,Low,High
+BEN-0262,23,Male,Secondary,Unemployed,Low,Livelihood,84.4,9,3,7,Yes,Yes,Good,Low,Moderate,Yes,78,High,Low
+BEN-0263,29,Male,Primary,Student,High,Health,77.6,7,2,6,Yes,Yes,Good,Medium,Near,Yes,71,Medium,Low
+BEN-0264,57,Male,Tertiary,Student,Low,Livelihood,47.2,4,4,6,No,Yes,None,High,Near,No,30,Low,High
+BEN-0265,60,Male,None,Self-employed,Low,Tech Skills,81.9,5,1,4,No,No,Good,Medium,Near,Yes,58,Medium,Medium
+BEN-0266,42,Male,Tertiary,Self-employed,Low,Tech Skills,52.0,4,5,7,Yes,Yes,None,Low,Near,No,39,Low,Medium
+BEN-0267,36,Male,Tertiary,Unemployed,High,Health,80.0,4,5,8,No,Yes,Poor,High,Near,Yes,56,Medium,Medium
+BEN-0268,31,Female,Primary,Student,Low,Livelihood,75.7,7,5,10,Yes,Yes,Poor,Low,Near,Yes,73,Medium,Low
+BEN-0269,43,Female,None,Self-employed,Low,Health,54.4,6,3,7,No,No,None,Medium,Moderate,No,41,Low,High
+BEN-0270,42,Male,Tertiary,Unemployed,High,Health,58.5,5,6,10,Yes,Yes,Good,Medium,Far,No,48,Low,High
+BEN-0271,29,Male,Primary,Self-employed,Low,Livelihood,35.7,3,3,6,Yes,No,Poor,Low,Far,No,34,Low,High
+BEN-0272,17,Female,Secondary,Employed,High,Tech Skills,75.0,7,4,9,Yes,No,Good,Low,Near,Yes,73,Medium,Low
+BEN-0273,22,Female,Tertiary,Self-employed,Low,Tech Skills,67.7,6,6,8,No,Yes,None,Low,Near,Yes,53,Medium,Medium
+BEN-0274,59,Male,Secondary,Student,Medium,Health,58.5,5,4,6,Yes,No,Poor,High,Far,No,43,Low,High
+BEN-0275,34,Female,Secondary,Employed,Low,Livelihood,60.2,4,6,9,No,Yes,Good,Medium,Moderate,No,37,Low,Medium
+BEN-0276,37,Female,Secondary,Student,Low,Tech Skills,27.3,1,4,5,No,Yes,Poor,Medium,Moderate,No,14,Low,High
+BEN-0277,37,Male,None,Employed,High,Health,40.4,2,2,3,No,Yes,Good,High,Near,No,21,Low,High
+BEN-0278,51,Male,Tertiary,Student,Low,Tech Skills,100.0,10,5,9,Yes,Yes,Good,Medium,Near,Yes,85,High,Low
+BEN-0279,18,Female,Primary,Self-employed,High,Health,51.7,5,5,9,Yes,Yes,Poor,Medium,Moderate,Yes,58,Medium,Medium
+BEN-0280,19,Male,Primary,Student,Low,Tech Skills,92.0,8,1,5,Yes,Yes,Good,Medium,Moderate,Yes,78,High,Low
+BEN-0281,28,Female,Primary,Self-employed,Medium,Health,45.9,5,5,6,No,Yes,None,Medium,Near,No,29,Low,High
+BEN-0282,37,Male,Tertiary,Employed,High,Health,47.4,3,5,6,No,Yes,Poor,Medium,Far,No,25,Low,High
+BEN-0283,46,Female,Primary,Unemployed,Low,Tech Skills,69.8,8,1,5,Yes,Yes,Poor,High,Moderate,Yes,70,Medium,Medium
+BEN-0284,38,Male,Tertiary,Unemployed,Medium,Livelihood,45.5,5,4,5,No,Yes,Good,High,Moderate,No,28,Low,High
+BEN-0285,35,Female,Secondary,Employed,Low,Health,99.3,9,2,8,Yes,Yes,Good,Medium,Near,Yes,88,High,Low
+BEN-0286,58,Female,Tertiary,Unemployed,Medium,Health,60.1,4,6,9,Yes,No,None,Medium,Moderate,No,45,Low,High
+BEN-0287,23,Male,Tertiary,Unemployed,Low,Livelihood,68.5,9,4,9,Yes,No,Good,High,Moderate,Yes,74,Medium,Medium
+BEN-0288,41,Female,Tertiary,Unemployed,Low,Livelihood,63.3,5,5,8,No,Yes,Poor,Low,Near,Yes,52,Medium,Medium
+BEN-0289,40,Female,Tertiary,Unemployed,Medium,Financial Literacy,75.2,6,6,10,Yes,Yes,Good,High,Moderate,Yes,68,Medium,Medium
+BEN-0290,37,Female,Primary,Self-employed,Low,Health,98.1,10,2,8,Yes,Yes,Good,Low,Moderate,Yes,89,High,Low
+BEN-0291,52,Male,Tertiary,Unemployed,Low,Tech Skills,38.2,3,5,6,No,No,Poor,High,Far,No,22,Low,High
+BEN-0292,28,Male,Secondary,Self-employed,Low,Health,90.2,10,3,10,Yes,Yes,Poor,High,Near,Yes,89,High,Low
+BEN-0293,58,Male,Secondary,Unemployed,Medium,Health,46.4,4,4,8,Yes,No,Poor,Medium,Far,No,42,Low,High
+BEN-0294,30,Female,Tertiary,Unemployed,Low,Tech Skills,77.7,8,8,10,Yes,Yes,None,Low,Moderate,Yes,68,Medium,Low
+BEN-0295,40,Female,Tertiary,Unemployed,Medium,Financial Literacy,77.8,5,6,9,Yes,Yes,Good,High,Near,Yes,65,Medium,Medium
+BEN-0296,39,Female,Secondary,Unemployed,High,Tech Skills,58.0,7,4,7,Yes,No,Good,Medium,Near,Yes,62,Medium,Low
+BEN-0297,54,Female,Secondary,Unemployed,Low,Financial Literacy,80.0,8,3,8,Yes,Yes,Good,Medium,Near,Yes,76,High,Low
+BEN-0298,35,Male,Secondary,Unemployed,Low,Tech Skills,59.1,5,4,6,No,No,Poor,Medium,Near,No,36,Low,High
+BEN-0299,28,Male,Secondary,Employed,Medium,Tech Skills,60.1,6,4,7,Yes,Yes,Good,Medium,Moderate,Yes,61,Medium,Medium
+BEN-0300,16,Male,Secondary,Unemployed,Low,Livelihood,63.0,5,4,7,No,Yes,Poor,Medium,Moderate,No,40,Low,High
+BEN-0301,32,Female,Secondary,Student,Low,Livelihood,83.0,7,5,10,Yes,Yes,Good,Low,Near,Yes,76,High,Low
+BEN-0302,53,Male,Primary,Unemployed,Medium,Tech Skills,58.0,7,2,6,Yes,Yes,Poor,Medium,Far,No,52,Medium,Medium
+BEN-0303,16,Female,None,Self-employed,Low,Financial Literacy,65.0,8,1,5,Yes,Yes,Poor,High,Near,Yes,69,Medium,Medium
+BEN-0304,56,Female,Secondary,Unemployed,Low,Tech Skills,65.7,6,4,8,Yes,Yes,None,Low,Moderate,Yes,65,Medium,Medium
+BEN-0305,40,Female,Secondary,Self-employed,Medium,Health,58.9,7,3,7,Yes,Yes,Good,Medium,Far,Yes,65,Medium,Medium
+BEN-0306,22,Female,Tertiary,Self-employed,Low,Financial Literacy,57.0,6,6,8,Yes,Yes,None,Medium,Far,Yes,57,Medium,High
+BEN-0307,29,Female,Secondary,Self-employed,Low,Health,48.0,3,4,6,No,Yes,Good,High,Moderate,No,28,Low,High
+BEN-0308,40,Female,None,Self-employed,Low,Tech Skills,100.0,6,1,5,No,Yes,Good,Medium,Moderate,Yes,69,Medium,Low
+BEN-0309,30,Female,Primary,Employed,Medium,Tech Skills,51.3,3,3,6,Yes,Yes,Good,High,Near,No,39,Low,High
+BEN-0310,20,Male,Primary,Unemployed,Medium,Health,63.8,4,1,3,No,Yes,Good,Low,Near,No,35,Low,Medium
+BEN-0311,45,Female,Tertiary,Employed,Low,Health,46.9,1,6,7,No,No,Poor,Medium,Moderate,No,21,Low,High
+BEN-0312,46,Female,Primary,Self-employed,Low,Tech Skills,90.6,9,3,8,No,Yes,Good,High,Near,Yes,74,Medium,Low
+BEN-0313,21,Male,Secondary,Student,Low,Livelihood,52.5,5,6,8,Yes,Yes,Good,High,Near,No,41,Low,Medium
+BEN-0314,28,Male,Tertiary,Unemployed,Low,Financial Literacy,74.0,7,6,10,Yes,No,Poor,Medium,Near,Yes,70,Medium,Low
+BEN-0315,26,Female,Tertiary,Self-employed,Low,Tech Skills,62.5,3,4,8,Yes,Yes,Poor,Medium,Far,No,46,Low,High
+BEN-0316,45,Female,Primary,Employed,High,Health,63.7,4,1,4,Yes,Yes,Poor,Medium,Far,No,46,Low,High
+BEN-0317,48,Male,None,Student,Low,Financial Literacy,76.3,7,1,5,Yes,No,Poor,Low,Far,Yes,71,Medium,Medium
+BEN-0318,48,Female,Primary,Student,Medium,Health,74.0,8,2,4,No,Yes,Good,High,Moderate,Yes,59,Medium,Medium
+BEN-0319,58,Female,None,Employed,Low,Tech Skills,50.7,3,4,4,No,Yes,Poor,High,Near,No,24,Low,High
+BEN-0320,50,Male,Primary,Student,Low,Livelihood,75.7,8,3,9,Yes,No,Good,Medium,Near,Yes,77,High,Low
+BEN-0321,30,Female,Secondary,Self-employed,Low,Tech Skills,45.9,4,5,9,Yes,No,Good,Low,Moderate,No,42,Low,High
+BEN-0322,20,Male,Tertiary,Employed,Low,Tech Skills,73.4,7,5,10,Yes,Yes,Good,Medium,Moderate,Yes,72,Medium,Low
+BEN-0323,43,Male,Secondary,Unemployed,Medium,Health,64.9,8,4,7,Yes,Yes,Poor,Low,Near,Yes,66,Medium,Low
+BEN-0324,57,Male,Secondary,Unemployed,High,Health,59.4,5,4,8,Yes,No,Good,High,Moderate,Yes,61,Medium,Medium
+BEN-0325,59,Female,Primary,Student,Medium,Tech Skills,43.4,4,4,7,Yes,Yes,Poor,Medium,Moderate,No,39,Low,High
+BEN-0326,26,Female,Tertiary,Employed,Low,Livelihood,77.7,8,5,10,No,Yes,Good,Low,Near,Yes,68,Medium,Low
+BEN-0327,26,Female,Secondary,Self-employed,Medium,Health,44.2,3,3,6,No,Yes,Good,Medium,Near,No,29,Low,High
+BEN-0328,17,Female,Tertiary,Self-employed,Low,Financial Literacy,64.1,6,7,8,No,Yes,Good,High,Near,No,37,Low,High
+BEN-0329,22,Male,Tertiary,Employed,Medium,Financial Literacy,49.8,3,5,8,No,Yes,Good,Low,Moderate,No,31,Low,High
+BEN-0330,40,Female,Secondary,Unemployed,Low,Health,52.1,7,4,8,Yes,Yes,Good,Medium,Far,No,50,Medium,Medium
+BEN-0331,40,Female,Primary,Student,Low,Health,83.2,8,1,7,Yes,Yes,Poor,Medium,Moderate,Yes,80,High,Low
+BEN-0332,32,Male,Primary,Student,Low,Tech Skills,79.2,8,3,7,Yes,Yes,Poor,Low,Moderate,Yes,74,Medium,Low
+BEN-0333,29,Male,Secondary,Unemployed,Low,Financial Literacy,67.1,5,4,6,No,No,Good,Medium,Far,No,38,Low,High
+BEN-0334,53,Female,Tertiary,Employed,Low,Tech Skills,93.8,8,5,7,Yes,Yes,Poor,Medium,Near,Yes,74,Medium,Low
+BEN-0335,36,Female,Secondary,Employed,Medium,Financial Literacy,56.2,4,4,6,No,Yes,Good,Low,Moderate,No,33,Low,Medium
+BEN-0336,52,Male,Secondary,Self-employed,Medium,Livelihood,97.0,8,3,9,Yes,Yes,Good,Low,Moderate,Yes,85,High,Low
+BEN-0337,59,Male,Secondary,Unemployed,High,Livelihood,45.5,5,4,5,Yes,Yes,Good,High,Moderate,No,36,Low,High
+BEN-0338,30,Male,Primary,Self-employed,Low,Livelihood,78.4,7,3,6,Yes,No,Poor,Medium,Near,Yes,69,Medium,Low
+BEN-0339,25,Male,Secondary,Unemployed,Low,Livelihood,44.1,1,5,5,No,No,Good,Medium,Far,No,17,Low,High
+BEN-0340,58,Male,Secondary,Self-employed,Low,Livelihood,46.0,3,4,6,Yes,Yes,Poor,Medium,Far,No,35,Low,High
+BEN-0341,44,Female,Secondary,Employed,Low,Livelihood,79.6,5,5,9,Yes,Yes,Good,High,Near,Yes,68,Medium,Medium
+BEN-0342,29,Female,Secondary,Employed,Low,Financial Literacy,79.2,8,4,9,Yes,Yes,Poor,High,Near,Yes,76,High,Low
+BEN-0343,43,Female,Primary,Self-employed,Low,Livelihood,74.8,4,2,6,No,Yes,Good,High,Near,No,44,Low,Medium
+BEN-0344,39,Male,Secondary,Self-employed,Low,Livelihood,61.0,5,4,7,No,Yes,Poor,Medium,Moderate,No,39,Low,High
+BEN-0345,56,Male,Primary,Unemployed,Low,Tech Skills,68.8,7,1,6,Yes,Yes,Poor,Medium,Moderate,Yes,71,Medium,Medium
+BEN-0346,27,Female,Tertiary,Unemployed,Low,Financial Literacy,75.4,6,5,7,No,Yes,Good,Medium,Near,Yes,55,Medium,Low
+BEN-0347,60,Female,Primary,Unemployed,Medium,Tech Skills,68.3,7,1,3,Yes,Yes,Good,Medium,Far,Yes,63,Medium,Medium
+BEN-0348,58,Female,Primary,Unemployed,Low,Livelihood,70.6,6,2,5,No,Yes,Poor,Medium,Near,Yes,56,Medium,Medium
+BEN-0349,24,Male,Secondary,Employed,High,Tech Skills,69.9,3,2,6,Yes,Yes,None,Low,Moderate,Yes,60,Medium,Medium
+BEN-0350,23,Female,Secondary,Self-employed,Low,Livelihood,79.8,7,4,9,Yes,Yes,None,Medium,Near,Yes,74,Medium,Low
+BEN-0351,39,Female,Secondary,Unemployed,Medium,Livelihood,40.2,4,6,8,No,Yes,Good,Medium,Moderate,No,27,Low,High
+BEN-0352,18,Female,Secondary,Student,Medium,Livelihood,69.2,9,4,10,Yes,Yes,Poor,Low,Moderate,Yes,77,High,Low
+BEN-0353,29,Female,Tertiary,Employed,Medium,Health,61.6,8,6,10,Yes,Yes,Good,Low,Near,Yes,68,Medium,Low
+BEN-0354,35,Female,Secondary,Employed,Medium,Financial Literacy,60.9,2,6,8,No,Yes,Good,High,Moderate,No,30,Low,High
+BEN-0355,59,Female,Secondary,Student,Medium,Livelihood,73.0,5,4,6,No,Yes,Poor,Medium,Far,No,41,Low,High
+BEN-0356,60,Female,Secondary,Unemployed,Low,Livelihood,50.4,2,3,6,Yes,No,Poor,High,Moderate,No,37,Low,High
+BEN-0357,22,Female,None,Student,Low,Livelihood,47.8,6,1,3,No,No,Poor,Medium,Far,No,34,Low,High
+BEN-0358,56,Female,Secondary,Employed,Low,Financial Literacy,62.6,6,4,6,No,Yes,Poor,High,Moderate,No,39,Low,High
+BEN-0359,20,Female,Primary,Self-employed,Low,Financial Literacy,37.1,4,2,5,Yes,Yes,Good,High,Moderate,No,36,Low,High
+BEN-0360,49,Female,Secondary,Student,Low,Health,55.7,4,3,5,No,No,Poor,Low,Near,No,32,Low,Medium
+BEN-0361,54,Male,None,Self-employed,Low,Livelihood,71.1,8,3,6,Yes,Yes,Good,High,Moderate,Yes,68,Medium,Low
+BEN-0362,56,Female,Tertiary,Employed,Low,Tech Skills,31.4,4,6,8,No,Yes,Good,Low,Near,No,24,Low,Medium
+BEN-0363,26,Female,Secondary,Unemployed,Low,Financial Literacy,63.3,8,2,6,Yes,Yes,Good,Medium,Near,Yes,68,Medium,Low
+BEN-0364,56,Female,Tertiary,Unemployed,Low,Livelihood,77.4,7,4,7,Yes,Yes,None,High,Near,Yes,69,Medium,Medium
+BEN-0365,21,Female,Secondary,Unemployed,Low,Tech Skills,86.0,8,4,9,Yes,Yes,Poor,Medium,Near,Yes,79,High,Low
+BEN-0366,39,Female,None,Unemployed,Medium,Health,69.2,8,2,6,Yes,Yes,Good,Medium,Far,Yes,70,Medium,Medium
+BEN-0367,37,Female,Tertiary,Employed,Medium,Health,62.4,6,6,8,No,Yes,Poor,Medium,Far,No,39,Low,High
+BEN-0368,30,Male,Secondary,Unemployed,Low,Livelihood,61.0,4,7,10,No,Yes,None,Low,Moderate,No,37,Low,High
+BEN-0369,16,Female,Tertiary,Unemployed,Low,Tech Skills,79.8,7,5,10,Yes,Yes,None,Low,Near,Yes,74,Medium,Low
+BEN-0370,50,Female,Secondary,Unemployed,Low,Health,58.6,7,4,9,Yes,Yes,Poor,Low,Far,Yes,67,Medium,Medium
+BEN-0371,31,Female,Secondary,Employed,Low,Financial Literacy,77.6,10,5,10,Yes,Yes,Good,Low,Moderate,Yes,80,High,Low
+BEN-0372,45,Female,Tertiary,Unemployed,Medium,Tech Skills,63.1,5,4,9,Yes,Yes,Poor,Medium,Near,Yes,65,Medium,Medium
+BEN-0373,34,Female,Secondary,Student,Low,Livelihood,84.7,8,4,8,Yes,Yes,Poor,Medium,Moderate,Yes,76,High,Low
+BEN-0374,32,Male,Secondary,Unemployed,High,Tech Skills,75.3,7,4,6,No,Yes,None,Medium,Moderate,Yes,57,Medium,Medium
+BEN-0375,55,Male,Secondary,Unemployed,Low,Health,78.3,7,1,4,No,No,Poor,Medium,Near,Yes,61,Medium,Medium
+BEN-0376,20,Female,Secondary,Unemployed,Medium,Health,70.3,6,4,8,Yes,Yes,Good,Low,Moderate,Yes,67,Medium,Low
+BEN-0377,49,Female,Tertiary,Student,Low,Tech Skills,62.6,9,5,10,Yes,Yes,Good,Low,Moderate,Yes,72,Medium,Low
+BEN-0378,49,Female,Secondary,Unemployed,Low,Tech Skills,74.9,6,5,8,No,Yes,Poor,High,Near,Yes,58,Medium,Medium
+BEN-0379,33,Female,Secondary,Student,Medium,Livelihood,69.6,7,4,8,Yes,No,Good,High,Moderate,Yes,68,Medium,Medium
+BEN-0380,27,Male,Tertiary,Self-employed,Low,Tech Skills,72.6,9,4,9,Yes,No,Good,Medium,Moderate,Yes,76,High,Low
+BEN-0381,16,Female,Secondary,Unemployed,Medium,Tech Skills,58.1,5,4,8,Yes,No,Poor,Low,Moderate,No,48,Low,Medium
+BEN-0382,58,Female,Secondary,Self-employed,Low,Tech Skills,59.0,5,2,5,Yes,Yes,Poor,High,Far,No,46,Low,High
+BEN-0383,58,Male,Secondary,Self-employed,Low,Tech Skills,33.8,2,3,5,Yes,Yes,None,High,Far,No,29,Low,High
+BEN-0384,26,Female,Primary,Employed,Low,Livelihood,66.9,5,3,7,No,Yes,Poor,Medium,Moderate,Yes,55,Medium,Medium
+BEN-0385,17,Female,Secondary,Unemployed,Medium,Health,86.3,6,4,8,Yes,Yes,None,Low,Moderate,Yes,72,Medium,Low
+BEN-0386,21,Male,Primary,Student,Low,Livelihood,84.8,8,4,9,No,Yes,Poor,Low,Moderate,Yes,70,Medium,Low
+BEN-0387,19,Female,Primary,Self-employed,Medium,Tech Skills,76.9,8,1,8,Yes,Yes,Poor,Medium,Moderate,Yes,80,High,Low
+BEN-0388,53,Female,Secondary,Unemployed,Medium,Health,42.7,2,4,5,No,Yes,Good,High,Near,No,21,Low,High
+BEN-0389,56,Female,Secondary,Employed,Medium,Health,65.8,6,4,7,Yes,No,Poor,Medium,Moderate,Yes,63,Medium,Medium
+BEN-0390,22,Male,Tertiary,Student,Low,Health,100.0,10,6,10,Yes,Yes,Good,Medium,Moderate,Yes,85,High,Low
+BEN-0391,49,Female,Primary,Employed,Medium,Livelihood,59.8,4,3,7,Yes,Yes,Good,Medium,Moderate,Yes,59,Medium,Medium
+BEN-0392,24,Female,Primary,Student,High,Tech Skills,57.2,6,3,6,Yes,Yes,Good,High,Far,No,48,Low,High
+BEN-0393,32,Female,Tertiary,Unemployed,Low,Tech Skills,82.8,9,7,10,Yes,No,Poor,Medium,Moderate,Yes,74,Medium,Medium
+BEN-0394,42,Female,Primary,Student,Low,Financial Literacy,61.6,2,2,5,No,No,Poor,High,Near,No,33,Low,High
+BEN-0395,48,Male,Primary,Self-employed,Low,Financial Literacy,100.0,10,4,8,Yes,Yes,None,Medium,Near,Yes,85,High,Low
+BEN-0396,55,Female,Primary,Student,Low,Livelihood,53.7,3,2,6,Yes,No,None,Medium,Near,No,43,Low,High
+BEN-0397,18,Female,Secondary,Student,Medium,Livelihood,50.1,5,3,6,Yes,No,None,Medium,Near,No,43,Low,High
+BEN-0398,24,Male,Tertiary,Student,Low,Financial Literacy,76.1,4,6,7,No,No,Good,Medium,Moderate,Yes,49,Low,Medium
+BEN-0399,28,Male,Secondary,Self-employed,Low,Livelihood,32.3,4,2,2,No,No,None,High,Near,No,19,Low,High
+BEN-0400,29,Female,Secondary,Self-employed,Low,Livelihood,60.2,3,5,7,No,Yes,Poor,Medium,Near,No,32,Low,High
+BEN-0401,60,Male,Primary,Employed,Low,Tech Skills,63.1,4,3,7,Yes,No,None,Medium,Near,No,48,Low,High
+BEN-0402,50,Male,Secondary,Student,Low,Financial Literacy,77.5,6,5,8,No,Yes,Good,Medium,Moderate,Yes,59,Medium,Medium
+BEN-0403,30,Female,Secondary,Unemployed,Medium,Health,67.6,5,4,6,No,No,Good,Medium,Moderate,Yes,51,Medium,Medium
+BEN-0404,59,Male,Primary,Self-employed,Low,Livelihood,74.4,5,3,6,Yes,Yes,None,Medium,Near,Yes,64,Medium,Medium
+BEN-0405,38,Male,Primary,Student,Low,Livelihood,61.4,6,3,7,Yes,No,Good,High,Near,Yes,63,Medium,Medium
+BEN-0406,38,Female,Primary,Unemployed,Medium,Health,81.0,4,2,5,No,No,Good,Medium,Near,Yes,56,Medium,Medium
+BEN-0407,35,Male,Primary,Employed,Low,Livelihood,100.0,8,2,8,Yes,Yes,Good,Medium,Near,Yes,86,High,Low
+BEN-0408,22,Female,Secondary,Unemployed,Low,Livelihood,73.7,5,4,8,No,No,Good,Medium,Near,Yes,58,Medium,Medium
+BEN-0409,58,Male,Secondary,Student,Low,Health,82.4,9,4,8,Yes,Yes,Good,Low,Near,Yes,77,High,Low
+BEN-0410,16,Male,None,Unemployed,High,Tech Skills,49.8,7,1,5,Yes,Yes,None,Medium,Near,Yes,61,Medium,Medium
+BEN-0411,23,Female,Secondary,Employed,Medium,Livelihood,46.1,6,4,9,Yes,Yes,None,Medium,Far,No,49,Low,High
+BEN-0412,26,Male,Tertiary,Self-employed,Low,Livelihood,47.0,3,7,10,No,No,None,Medium,Moderate,No,30,Low,High
+BEN-0413,28,Female,Secondary,Student,Low,Health,41.5,1,4,5,No,Yes,Good,High,Far,No,19,Low,High
+BEN-0414,21,Male,Tertiary,Employed,Low,Tech Skills,70.8,7,5,9,Yes,Yes,Good,High,Near,Yes,69,Medium,Low
+BEN-0415,16,Male,Secondary,Unemployed,Medium,Financial Literacy,95.9,10,2,5,Yes,Yes,Good,High,Near,Yes,81,High,Low
+BEN-0416,46,Female,Tertiary,Self-employed,Low,Health,81.5,9,5,10,Yes,Yes,Good,Medium,Far,Yes,79,High,Low
+BEN-0417,59,Female,Primary,Student,Medium,Tech Skills,74.8,8,3,8,Yes,Yes,Good,Medium,Near,Yes,75,High,Low
+BEN-0418,21,Female,Secondary,Student,Medium,Health,31.1,1,5,5,No,No,Poor,High,Moderate,No,13,Low,High
+BEN-0419,29,Female,Primary,Unemployed,Low,Health,73.7,6,3,7,Yes,Yes,None,Medium,Far,Yes,68,Medium,Medium
+BEN-0420,38,Female,Secondary,Unemployed,Medium,Financial Literacy,62.3,9,5,8,Yes,No,Poor,Medium,Moderate,Yes,67,Medium,Medium
+BEN-0421,57,Female,Secondary,Employed,High,Financial Literacy,52.8,3,5,8,Yes,Yes,Good,Medium,Near,No,40,Low,Medium
+BEN-0422,47,Female,Primary,Student,Low,Financial Literacy,63.0,3,4,5,No,No,Good,High,Moderate,No,31,Low,High
+BEN-0423,50,Female,Secondary,Employed,Medium,Livelihood,95.4,10,5,10,Yes,Yes,Good,Low,Near,Yes,86,High,Low
+BEN-0424,42,Male,Primary,Employed,Medium,Tech Skills,34.0,2,4,5,No,Yes,Good,Medium,Near,No,18,Low,High
+BEN-0425,34,Male,Primary,Student,Low,Tech Skills,64.5,5,3,7,Yes,Yes,Poor,Low,Near,Yes,63,Medium,Medium
+BEN-0426,24,Male,Primary,Self-employed,Medium,Health,62.5,8,1,6,Yes,Yes,Good,Medium,Far,Yes,70,Medium,Medium
+BEN-0427,54,Female,Secondary,Student,Low,Health,68.3,6,5,9,No,Yes,Poor,Medium,Moderate,No,46,Low,High
+BEN-0428,52,Male,Primary,Unemployed,Medium,Tech Skills,56.8,5,4,6,Yes,No,None,Medium,Near,No,43,Low,High
+BEN-0429,17,Male,Secondary,Unemployed,Medium,Health,56.4,3,6,7,No,Yes,Good,Medium,Near,No,28,Low,High
+BEN-0430,48,Female,Primary,Unemployed,Low,Health,76.2,9,4,8,Yes,Yes,Good,High,Moderate,Yes,75,High,Low
+BEN-0431,19,Female,Secondary,Unemployed,Low,Health,42.4,3,6,9,No,Yes,Good,High,Far,No,28,Low,High
+BEN-0432,49,Male,Tertiary,Unemployed,Low,Financial Literacy,71.6,7,6,10,No,No,Good,Medium,Near,Yes,61,Medium,Low
+BEN-0433,53,Female,Secondary,Unemployed,Low,Financial Literacy,41.4,4,4,5,No,Yes,Poor,High,Near,No,25,Low,High
+BEN-0434,21,Female,Secondary,Student,Low,Livelihood,40.1,4,3,5,Yes,Yes,Poor,Medium,Far,No,35,Low,High
+BEN-0435,35,Male,Tertiary,Self-employed,Low,Livelihood,50.6,3,5,5,No,Yes,None,High,Far,No,24,Low,High
+BEN-0436,21,Female,Tertiary,Self-employed,Low,Financial Literacy,57.5,6,4,7,No,Yes,Poor,Low,Far,No,40,Low,High
+BEN-0437,41,Female,Secondary,Employed,Low,Health,89.9,10,4,7,Yes,Yes,Good,Medium,Near,Yes,79,High,Low
+BEN-0438,57,Male,Tertiary,Unemployed,Low,Financial Literacy,69.5,4,5,10,Yes,Yes,Good,Medium,Near,Yes,65,Medium,Medium
+BEN-0439,19,Male,Tertiary,Employed,Medium,Health,55.9,5,5,8,No,Yes,Good,Low,Moderate,No,37,Low,Medium
+BEN-0440,33,Female,Tertiary,Unemployed,Low,Tech Skills,96.1,9,5,10,Yes,Yes,Good,Medium,Near,Yes,84,High,Low
+BEN-0441,59,Male,Secondary,Unemployed,Low,Tech Skills,28.7,1,5,7,No,Yes,None,Low,Far,No,17,Low,High
+BEN-0442,29,Male,Primary,Employed,Low,Tech Skills,80.5,7,1,4,No,Yes,Poor,Medium,Near,Yes,62,Medium,Low
+BEN-0443,21,Female,None,Student,Low,Tech Skills,90.5,7,2,6,Yes,No,Good,Low,Moderate,Yes,76,High,Low
+BEN-0444,37,Male,Secondary,Unemployed,Medium,Financial Literacy,80.0,7,5,10,Yes,Yes,Good,Low,Far,Yes,74,Medium,Low
+BEN-0445,38,Female,Secondary,Self-employed,Low,Livelihood,39.4,1,6,6,No,Yes,Good,High,Far,No,16,Low,High
+BEN-0446,45,Female,Secondary,Employed,Low,Livelihood,51.6,5,5,9,Yes,Yes,None,Medium,Moderate,No,46,Low,High
+BEN-0447,30,Male,Secondary,Employed,High,Financial Literacy,46.1,3,6,8,No,Yes,Good,High,Far,No,27,Low,High
+BEN-0448,59,Female,Secondary,Unemployed,Medium,Tech Skills,54.9,4,4,7,Yes,No,Good,Medium,Near,No,43,Low,Medium
+BEN-0449,39,Male,Tertiary,Employed,Medium,Health,67.5,9,5,10,Yes,Yes,Good,Low,Near,Yes,74,Medium,Low
+BEN-0450,28,Male,Primary,Unemployed,Medium,Financial Literacy,72.0,6,3,6,No,Yes,Poor,Medium,Near,Yes,57,Medium,Medium
+BEN-0451,59,Female,Primary,Self-employed,Medium,Tech Skills,68.1,9,3,9,Yes,Yes,Poor,Medium,Far,Yes,77,High,Medium
+BEN-0452,57,Male,Tertiary,Unemployed,Low,Tech Skills,39.3,3,4,6,No,Yes,Poor,Low,Far,No,25,Low,High
+BEN-0453,38,Female,Tertiary,Employed,Low,Tech Skills,76.5,6,4,7,Yes,No,Good,High,Near,Yes,66,Medium,Medium
+BEN-0454,17,Male,Tertiary,Student,Low,Livelihood,83.4,10,4,9,Yes,Yes,Good,Medium,Near,Yes,82,High,Low
+BEN-0455,42,Female,Tertiary,Unemployed,Low,Financial Literacy,83.1,6,6,10,Yes,Yes,None,High,Near,Yes,71,Medium,Medium
+BEN-0456,40,Male,Tertiary,Student,Low,Tech Skills,72.0,6,5,7,No,No,Good,Medium,Near,No,42,Low,Medium
+BEN-0457,22,Female,Primary,Unemployed,Low,Financial Literacy,65.8,6,2,4,No,No,Good,Medium,Far,No,40,Low,High
+BEN-0458,44,Female,Secondary,Self-employed,Medium,Tech Skills,73.7,4,3,5,No,Yes,Poor,Low,Near,Yes,51,Medium,Low
+BEN-0459,53,Male,Primary,Employed,Medium,Tech Skills,70.7,6,3,6,No,Yes,Good,High,Moderate,Yes,56,Medium,Medium
+BEN-0460,20,Male,Secondary,Unemployed,Medium,Tech Skills,45.0,4,5,8,No,Yes,Good,Medium,Moderate,No,31,Low,High
+BEN-0461,48,Female,Tertiary,Student,Low,Tech Skills,61.3,7,4,8,No,No,Poor,Low,Near,Yes,57,Medium,Medium
+BEN-0462,22,Male,Secondary,Self-employed,Low,Financial Literacy,71.5,8,3,7,Yes,No,Poor,Low,Near,Yes,71,Medium,Low
+BEN-0463,49,Male,Secondary,Unemployed,Low,Health,51.6,6,5,6,No,Yes,Good,Medium,Far,No,33,Low,High
+BEN-0464,34,Female,Primary,Student,Low,Livelihood,59.2,4,1,4,No,No,Good,High,Moderate,No,36,Low,High
+BEN-0465,16,Female,Primary,Employed,Medium,Tech Skills,60.9,3,3,4,No,Yes,Poor,High,Moderate,No,30,Low,High
+BEN-0466,59,Female,Primary,Employed,Medium,Financial Literacy,82.5,10,4,9,Yes,Yes,Good,Medium,Near,Yes,81,High,Low
+BEN-0467,23,Male,None,Employed,Medium,Financial Literacy,55.5,3,3,4,Yes,Yes,Good,High,Far,No,36,Low,High
+BEN-0468,42,Female,Tertiary,Student,Medium,Financial Literacy,29.7,1,6,7,No,No,Poor,High,Far,No,15,Low,High
+BEN-0469,24,Female,Secondary,Unemployed,High,Financial Literacy,74.4,8,5,10,Yes,Yes,Poor,Medium,Far,Yes,75,High,Medium
+BEN-0470,57,Female,Tertiary,Student,Low,Livelihood,67.9,9,7,10,Yes,Yes,None,Medium,Moderate,Yes,69,Medium,Medium
+BEN-0471,49,Male,Secondary,Employed,Low,Tech Skills,44.7,4,2,5,No,Yes,Good,Low,Far,No,31,Low,High
+BEN-0472,52,Female,Primary,Self-employed,Low,Financial Literacy,74.3,8,2,8,Yes,No,Good,Low,Near,Yes,77,High,Low
+BEN-0473,35,Male,Primary,Self-employed,Low,Financial Literacy,38.6,2,4,5,Yes,No,Poor,Medium,Moderate,No,28,Low,High
+BEN-0474,37,Female,Tertiary,Employed,Low,Health,76.5,7,5,10,Yes,Yes,Poor,Low,Near,Yes,73,Medium,Low
+BEN-0475,44,Male,Primary,Employed,Low,Tech Skills,63.2,3,4,6,Yes,Yes,Good,High,Moderate,No,41,Low,High
+BEN-0476,51,Female,Tertiary,Employed,High,Tech Skills,32.0,3,5,7,No,No,Poor,High,Far,No,22,Low,High
+BEN-0477,54,Female,Primary,Self-employed,Low,Tech Skills,73.2,4,3,5,No,No,Good,Medium,Far,Yes,51,Medium,Medium
+BEN-0478,16,Male,Secondary,Unemployed,High,Tech Skills,37.8,1,4,5,No,Yes,None,Medium,Moderate,No,18,Low,High
+BEN-0479,45,Male,Tertiary,Student,Medium,Tech Skills,67.9,6,4,8,No,Yes,Poor,Medium,Moderate,No,46,Low,High
+BEN-0480,20,Female,Primary,Unemployed,Medium,Financial Literacy,85.6,8,2,5,No,No,Good,Low,Far,Yes,65,Medium,Low
+BEN-0481,28,Female,Primary,Self-employed,Medium,Health,66.1,6,3,6,Yes,No,None,Medium,Far,Yes,63,Medium,High
+BEN-0482,53,Male,Tertiary,Unemployed,Low,Livelihood,57.6,5,4,6,No,Yes,None,Low,Moderate,No,35,Low,High
+BEN-0483,27,Male,Primary,Unemployed,Medium,Tech Skills,61.1,7,4,8,Yes,Yes,Good,Medium,Near,Yes,65,Medium,Low
+BEN-0484,51,Female,Secondary,Self-employed,Low,Financial Literacy,61.9,6,5,10,Yes,Yes,Good,Low,Near,No,54,Medium,Medium
+BEN-0485,36,Female,Secondary,Employed,High,Health,44.2,2,5,6,No,No,Poor,Low,Far,No,22,Low,High
+BEN-0486,26,Male,Primary,Self-employed,Low,Tech Skills,57.4,5,2,4,No,Yes,Good,Low,Moderate,No,35,Low,Medium
+BEN-0487,31,Male,Secondary,Employed,Low,Health,55.9,6,2,3,Yes,Yes,Good,High,Moderate,No,42,Low,High
+BEN-0488,39,Male,Secondary,Unemployed,Medium,Financial Literacy,62.4,6,4,8,No,Yes,Good,Low,Moderate,No,44,Low,Medium
+BEN-0489,50,Female,Secondary,Self-employed,Medium,Tech Skills,62.6,7,7,10,Yes,No,None,Medium,Near,Yes,63,Medium,Medium
+BEN-0490,43,Female,Tertiary,Student,Low,Livelihood,79.8,6,6,9,Yes,No,Good,Medium,Near,Yes,67,Medium,Low
+BEN-0491,57,Male,Primary,Student,Medium,Tech Skills,37.7,5,2,4,Yes,No,Poor,Medium,Far,No,36,Low,High
+BEN-0492,55,Male,None,Unemployed,Low,Financial Literacy,67.4,7,2,3,Yes,Yes,Good,Medium,Near,Yes,60,Medium,Low
+BEN-0493,49,Male,Secondary,Unemployed,Medium,Tech Skills,69.8,6,5,8,Yes,No,Good,Low,Moderate,Yes,64,Medium,Medium
+BEN-0494,43,Female,Tertiary,Unemployed,Low,Financial Literacy,56.3,5,4,8,Yes,No,None,Medium,Moderate,Yes,60,Medium,Medium
+BEN-0495,29,Female,None,Unemployed,Low,Tech Skills,89.7,8,3,8,Yes,Yes,Good,Medium,Far,Yes,80,High,Low
+BEN-0496,34,Male,Primary,Unemployed,Low,Tech Skills,80.3,9,3,8,Yes,Yes,Good,Medium,Near,Yes,79,High,Low
+BEN-0497,21,Female,Secondary,Unemployed,Low,Health,36.4,1,4,5,No,No,Good,Medium,Moderate,No,17,Low,High
+BEN-0498,32,Male,Tertiary,Unemployed,Low,Health,68.9,4,5,9,No,Yes,Poor,Medium,Near,Yes,54,Medium,Medium
+BEN-0499,57,Female,Primary,Unemployed,Low,Health,75.6,5,4,5,No,Yes,Good,Medium,Near,Yes,51,Medium,Low
+BEN-0500,35,Male,Secondary,Unemployed,Low,Livelihood,79.2,10,3,8,Yes,Yes,Good,Low,Near,Yes,80,High,Low
+BEN-0501,21,Male,Secondary,Employed,Low,Tech Skills,47.0,5,2,5,No,No,Good,Medium,Near,No,34,Low,High
+BEN-0502,45,Female,Secondary,Self-employed,Low,Health,83.6,4,4,6,No,Yes,Good,Low,Far,Yes,54,Medium,Medium
+BEN-0503,59,Female,Primary,Student,Low,Livelihood,45.0,6,1,5,Yes,No,Good,Medium,Far,No,46,Low,High
+BEN-0504,55,Male,Primary,Employed,Medium,Health,81.3,9,2,7,Yes,Yes,Poor,Medium,Near,Yes,79,High,Low
+BEN-0505,28,Male,Secondary,Student,High,Tech Skills,66.8,5,5,9,Yes,No,Good,Low,Far,Yes,63,Medium,Medium
+BEN-0506,36,Female,Secondary,Self-employed,Low,Financial Literacy,84.4,5,5,10,Yes,Yes,Good,Low,Moderate,Yes,72,Medium,Low
+BEN-0507,39,Male,Tertiary,Unemployed,Medium,Livelihood,86.9,8,6,10,Yes,No,Poor,Medium,Moderate,Yes,76,High,Low
+BEN-0508,27,Male,Secondary,Employed,Low,Financial Literacy,62.9,8,5,9,Yes,No,Poor,Medium,Far,Yes,68,Medium,Medium
+BEN-0509,28,Female,Secondary,Employed,Low,Tech Skills,58.2,7,6,10,Yes,Yes,Good,High,Moderate,Yes,64,Medium,Medium
+BEN-0510,26,Female,Tertiary,Employed,Medium,Livelihood,77.5,4,4,6,No,Yes,Good,High,Near,No,40,Low,Medium
+BEN-0511,60,Female,Secondary,Student,Medium,Health,58.2,7,4,8,Yes,No,Good,High,Near,Yes,64,Medium,Medium
+BEN-0512,49,Female,Secondary,Self-employed,Medium,Livelihood,65.3,3,4,8,Yes,Yes,None,Medium,Moderate,No,47,Low,High
+BEN-0513,53,Female,Tertiary,Employed,Low,Livelihood,40.9,3,6,6,No,Yes,Good,Low,Far,No,20,Low,High
+BEN-0514,52,Female,Primary,Student,Medium,Livelihood,57.5,5,3,8,Yes,Yes,Good,Medium,Moderate,No,51,Medium,Medium
+BEN-0515,59,Male,Secondary,Employed,Low,Tech Skills,73.7,9,6,10,Yes,No,Good,Medium,Near,Yes,74,Medium,Low
+BEN-0516,20,Female,Secondary,Student,Low,Health,82.2,9,3,8,Yes,Yes,Good,Medium,Near,Yes,79,High,Low
+BEN-0517,55,Male,Primary,Student,Low,Financial Literacy,40.2,5,4,9,Yes,Yes,Good,Medium,Far,No,45,Low,High
+BEN-0518,18,Female,Secondary,Unemployed,High,Tech Skills,84.0,6,5,9,Yes,No,Good,Low,Near,Yes,71,Medium,Low
+BEN-0519,37,Female,Primary,Employed,Low,Tech Skills,59.5,7,3,5,Yes,Yes,Poor,Low,Moderate,Yes,60,Medium,Low
+BEN-0520,42,Male,Primary,Student,Medium,Livelihood,88.9,9,3,9,Yes,Yes,Poor,Low,Moderate,Yes,84,High,Low
+BEN-0521,32,Male,Secondary,Self-employed,Medium,Financial Literacy,62.1,3,4,7,No,Yes,Poor,Low,Near,No,35,Low,High
+BEN-0522,22,Female,Primary,Unemployed,Medium,Tech Skills,41.3,1,3,5,No,Yes,Poor,High,Near,No,21,Low,High
+BEN-0523,24,Female,Tertiary,Employed,Medium,Tech Skills,82.1,9,5,10,Yes,Yes,Good,Low,Near,Yes,79,High,Low
+BEN-0524,53,Female,Tertiary,Employed,Medium,Health,51.2,5,4,6,Yes,No,None,Medium,Near,No,41,Low,High
+BEN-0525,30,Female,Tertiary,Student,Low,Health,78.8,5,5,8,Yes,Yes,Poor,High,Moderate,Yes,65,Medium,Medium
+BEN-0526,29,Female,Primary,Student,Low,Health,46.0,3,1,4,No,No,Poor,Medium,Far,No,30,Low,High
+BEN-0527,57,Female,Primary,Self-employed,Low,Livelihood,60.9,5,4,5,No,Yes,Poor,Medium,Near,No,34,Low,High
+BEN-0528,22,Female,Primary,Student,Low,Financial Literacy,80.3,7,2,7,Yes,Yes,Good,Medium,Moderate,Yes,75,High,Low
+BEN-0529,57,Female,Primary,Self-employed,Low,Tech Skills,62.9,4,3,6,Yes,Yes,Good,Medium,Near,Yes,58,Medium,Medium
+BEN-0530,57,Male,Tertiary,Self-employed,Low,Tech Skills,59.0,8,6,10,Yes,Yes,Good,Medium,Near,No,55,Medium,Medium
+BEN-0531,42,Male,Secondary,Unemployed,Low,Financial Literacy,58.7,5,5,7,No,No,Good,High,Moderate,No,36,Low,High
+BEN-0532,23,Female,Primary,Student,Low,Livelihood,41.6,2,1,3,No,Yes,Good,High,Moderate,No,24,Low,High
+BEN-0533,23,Female,Tertiary,Unemployed,Low,Livelihood,50.6,4,5,8,Yes,Yes,Good,High,Moderate,No,41,Low,High
+BEN-0534,28,Female,Secondary,Unemployed,Medium,Tech Skills,73.7,6,4,5,No,Yes,Good,High,Near,Yes,52,Medium,Medium
+BEN-0535,41,Female,None,Self-employed,Low,Livelihood,66.4,5,2,6,Yes,No,None,Medium,Moderate,No,51,Medium,High
+BEN-0536,22,Male,Primary,Student,High,Tech Skills,34.4,2,4,3,No,Yes,Poor,High,Moderate,No,16,Low,High
+BEN-0537,36,Male,Secondary,Self-employed,High,Tech Skills,37.3,1,3,3,No,No,Poor,Medium,Far,No,15,Low,High
+BEN-0538,21,Male,Tertiary,Unemployed,Low,Livelihood,59.3,6,3,6,Yes,Yes,Good,Medium,Moderate,Yes,60,Medium,Medium
+BEN-0539,40,Male,Primary,Unemployed,Medium,Tech Skills,77.9,5,4,6,Yes,Yes,Poor,High,Far,No,50,Medium,High
+BEN-0540,16,Male,Tertiary,Unemployed,Low,Tech Skills,61.7,3,4,6,No,No,None,High,Near,No,33,Low,High
+BEN-0541,47,Male,Tertiary,Employed,Medium,Tech Skills,55.1,7,3,5,Yes,Yes,Poor,High,Moderate,No,46,Low,High
+BEN-0542,18,Female,Tertiary,Unemployed,Low,Tech Skills,66.1,5,5,8,No,Yes,Poor,Medium,Moderate,No,41,Low,High
+BEN-0543,24,Female,Primary,Unemployed,Low,Tech Skills,54.0,6,4,6,Yes,No,Good,Medium,Near,Yes,56,Medium,Medium
+BEN-0544,23,Female,None,Employed,Low,Financial Literacy,53.6,1,1,2,No,Yes,Good,Medium,Moderate,No,23,Low,High
+BEN-0545,53,Female,Tertiary,Self-employed,Low,Tech Skills,68.5,6,7,10,Yes,Yes,Poor,Medium,Moderate,Yes,63,Medium,Medium
+BEN-0546,18,Female,Primary,Employed,High,Health,55.3,6,2,6,Yes,Yes,None,High,Far,No,49,Low,High
+BEN-0547,35,Male,Secondary,Employed,Medium,Livelihood,69.6,6,4,8,Yes,Yes,Good,High,Near,Yes,66,Medium,Medium
+BEN-0548,42,Male,Secondary,Student,Medium,Tech Skills,63.5,4,3,7,Yes,No,Good,Medium,Far,No,48,Low,High
+BEN-0549,39,Female,Primary,Employed,High,Livelihood,78.1,8,3,8,Yes,Yes,Good,Medium,Near,Yes,76,High,Low
+BEN-0550,46,Female,Tertiary,Self-employed,Medium,Health,56.7,5,5,6,No,No,Good,Medium,Moderate,No,32,Low,High
+BEN-0551,52,Female,Tertiary,Student,Low,Financial Literacy,62.9,8,4,9,Yes,Yes,None,Low,Moderate,Yes,71,Medium,Medium
+BEN-0552,33,Female,Secondary,Employed,Medium,Tech Skills,66.0,6,7,10,Yes,No,Poor,Low,Near,Yes,63,Medium,Medium
+BEN-0553,53,Male,Secondary,Student,Low,Livelihood,57.2,2,4,5,Yes,No,Good,High,Far,No,35,Low,High
+BEN-0554,30,Male,Tertiary,Student,Low,Health,65.8,5,5,7,Yes,No,Good,Medium,Far,Yes,58,Medium,Medium
+BEN-0555,60,Male,Secondary,Student,Low,Livelihood,51.8,2,5,5,No,Yes,Good,High,Far,No,22,Low,High
+BEN-0556,38,Female,Secondary,Self-employed,High,Tech Skills,42.5,4,6,10,No,Yes,Good,Low,Far,No,33,Low,High
+BEN-0557,49,Female,Tertiary,Student,Low,Financial Literacy,47.0,1,6,8,Yes,Yes,Poor,High,Moderate,No,31,Low,High
+BEN-0558,55,Female,Secondary,Student,Low,Tech Skills,63.6,5,3,6,No,Yes,Poor,Medium,Moderate,Yes,52,Medium,Medium
+BEN-0559,51,Male,Primary,Unemployed,Low,Health,70.6,7,3,6,No,Yes,Poor,Medium,Far,Yes,58,Medium,Medium
+BEN-0560,54,Male,Primary,Student,Low,Tech Skills,66.1,5,1,6,No,No,Good,Medium,Near,No,46,Low,Medium
+BEN-0561,40,Female,Primary,Self-employed,Low,Tech Skills,53.2,7,4,10,Yes,Yes,Poor,Medium,Far,Yes,68,Medium,Medium
+BEN-0562,17,Male,Secondary,Student,Medium,Tech Skills,60.1,3,2,6,Yes,No,Poor,High,Moderate,No,45,Low,High
+BEN-0563,38,Female,Secondary,Student,Medium,Financial Literacy,56.1,3,3,7,Yes,Yes,Good,Medium,Moderate,No,44,Low,High
+BEN-0564,24,Male,Secondary,Unemployed,Low,Tech Skills,81.3,8,4,7,No,No,Poor,Low,Near,Yes,64,Medium,Low
+BEN-0565,56,Female,Secondary,Student,Low,Health,69.6,6,4,8,No,Yes,Poor,Low,Near,Yes,58,Medium,Medium
+BEN-0566,26,Female,Tertiary,Self-employed,Low,Health,62.6,6,5,10,Yes,Yes,Poor,Medium,Near,Yes,66,Medium,Medium
+BEN-0567,26,Male,Tertiary,Employed,Low,Health,65.7,5,7,10,Yes,No,Good,Medium,Moderate,Yes,60,Medium,Medium
+BEN-0568,27,Female,Primary,Unemployed,Low,Health,56.6,4,4,5,No,No,Good,Medium,Near,No,30,Low,Medium
+BEN-0569,44,Female,Secondary,Unemployed,Medium,Financial Literacy,77.4,5,5,9,No,No,Poor,Medium,Near,No,47,Low,Medium
+BEN-0570,41,Female,Secondary,Unemployed,Medium,Health,70.2,8,3,7,Yes,No,Good,Medium,Near,Yes,71,Medium,Low
+BEN-0571,58,Female,Secondary,Student,Low,Livelihood,59.2,7,6,10,No,Yes,Good,High,Moderate,No,45,Low,Medium
+BEN-0572,34,Male,Primary,Employed,Low,Health,70.0,7,2,6,Yes,No,Poor,High,Near,Yes,68,Medium,Medium
+BEN-0573,28,Male,Tertiary,Unemployed,Low,Health,47.6,3,7,8,Yes,Yes,Good,High,Far,No,33,Low,High
+BEN-0574,18,Male,Tertiary,Student,Low,Livelihood,73.7,3,7,9,Yes,Yes,Good,High,Near,Yes,57,Medium,Medium
+BEN-0575,16,Female,Secondary,Student,High,Tech Skills,51.8,1,5,7,No,Yes,None,High,Moderate,No,25,Low,High
+BEN-0576,32,Female,Tertiary,Student,Medium,Tech Skills,41.2,5,6,9,No,Yes,Poor,Medium,Near,No,32,Low,High
+BEN-0577,57,Female,Tertiary,Student,Medium,Livelihood,64.5,4,2,5,Yes,Yes,Poor,High,Moderate,No,46,Low,High
+BEN-0578,39,Female,Secondary,Student,Medium,Livelihood,66.4,6,4,8,Yes,No,Poor,Low,Moderate,Yes,65,Medium,Medium
+BEN-0579,56,Female,Secondary,Self-employed,Medium,Financial Literacy,73.8,8,5,10,Yes,Yes,Good,Medium,Moderate,Yes,74,Medium,Low
+BEN-0580,20,Male,Secondary,Student,Medium,Health,62.5,7,5,8,Yes,No,Good,High,Moderate,Yes,63,Medium,Medium
+BEN-0581,20,Male,Tertiary,Unemployed,Low,Financial Literacy,70.6,7,4,8,Yes,Yes,Poor,Medium,Moderate,Yes,69,Medium,Low
+BEN-0582,53,Male,Primary,Student,Low,Livelihood,95.7,8,3,9,Yes,Yes,Good,Medium,Near,Yes,84,High,Low
+BEN-0583,20,Female,Secondary,Employed,Low,Livelihood,55.5,6,1,5,Yes,Yes,Good,Medium,Moderate,Yes,61,Medium,Medium
+BEN-0584,18,Female,Tertiary,Unemployed,Low,Health,72.2,6,5,10,Yes,Yes,Good,Medium,Near,Yes,70,Medium,Low
+BEN-0585,34,Female,Primary,Unemployed,Low,Tech Skills,66.3,5,1,4,Yes,Yes,None,High,Moderate,Yes,61,Medium,High
+BEN-0586,57,Female,Tertiary,Self-employed,Low,Tech Skills,65.7,6,6,10,No,No,Good,Medium,Moderate,Yes,57,Medium,Medium
+BEN-0587,47,Female,Secondary,Student,Medium,Health,77.4,8,5,10,Yes,Yes,Poor,Low,Moderate,Yes,76,High,Low
+BEN-0588,20,Female,Tertiary,Employed,Medium,Financial Literacy,100.0,10,5,10,No,Yes,Good,Medium,Moderate,Yes,80,High,Low
+BEN-0589,53,Female,Tertiary,Student,Low,Tech Skills,67.6,6,6,8,No,No,Poor,Medium,Near,No,41,Low,High
+BEN-0590,53,Male,Primary,Unemployed,Low,Tech Skills,87.8,9,3,10,No,Yes,Good,Low,Near,Yes,78,High,Low
+BEN-0591,52,Female,Secondary,Student,Medium,Health,68.7,5,4,8,Yes,No,Good,Medium,Near,Yes,64,Medium,Medium
+BEN-0592,56,Male,Secondary,Self-employed,Low,Tech Skills,49.1,6,3,5,Yes,No,Poor,Medium,Moderate,No,42,Low,High
+BEN-0593,26,Female,Secondary,Student,Low,Health,49.6,3,5,7,No,Yes,Poor,Low,Far,No,28,Low,High
+BEN-0594,60,Female,Secondary,Student,Low,Tech Skills,82.0,8,2,6,Yes,Yes,Good,Medium,Moderate,Yes,75,High,Low
+BEN-0595,30,Female,Tertiary,Unemployed,Low,Health,77.7,8,3,8,Yes,Yes,Good,Medium,Moderate,Yes,76,High,Low
+BEN-0596,52,Female,None,Unemployed,Low,Livelihood,76.6,7,2,6,Yes,Yes,Good,High,Near,Yes,71,Medium,Low
+BEN-0597,42,Female,Primary,Self-employed,Medium,Health,61.0,9,3,6,Yes,Yes,Good,Medium,Far,Yes,67,Medium,Medium
+BEN-0598,51,Female,Secondary,Student,Medium,Tech Skills,66.8,9,4,10,Yes,No,Poor,Low,Near,Yes,76,High,Low
+BEN-0599,44,Male,Secondary,Unemployed,Medium,Health,59.5,5,3,6,No,Yes,Good,High,Near,No,38,Low,High
+BEN-0600,44,Female,Secondary,Unemployed,Low,Health,65.1,7,6,10,Yes,No,Poor,Medium,Far,No,55,Medium,High
+BEN-0601,43,Male,None,Employed,Medium,Health,92.8,10,2,8,Yes,Yes,Good,Low,Near,Yes,87,High,Low
+BEN-0602,51,Female,Secondary,Employed,Medium,Health,42.9,1,4,4,No,Yes,Poor,High,Near,No,17,Low,High
+BEN-0603,49,Female,Tertiary,Employed,Low,Health,91.7,10,5,9,Yes,Yes,Good,Low,Near,Yes,82,High,Low
+BEN-0604,22,Female,None,Unemployed,Medium,Tech Skills,47.9,2,3,4,No,Yes,Good,High,Moderate,No,23,Low,High
+BEN-0605,53,Female,Secondary,Self-employed,Low,Financial Literacy,79.6,7,5,9,Yes,No,Good,Medium,Near,Yes,72,Medium,Low
+BEN-0606,40,Male,Tertiary,Unemployed,Low,Health,54.3,6,5,9,Yes,Yes,None,High,Moderate,No,49,Low,High
+BEN-0607,30,Male,None,Unemployed,Low,Tech Skills,73.9,7,3,6,No,Yes,Poor,High,Moderate,Yes,59,Medium,Medium
+BEN-0608,39,Male,Secondary,Employed,Low,Financial Literacy,70.1,5,2,6,Yes,Yes,Poor,Low,Near,No,53,Medium,Medium
+BEN-0609,59,Female,Primary,Unemployed,Low,Health,73.5,6,1,5,Yes,Yes,Good,High,Near,Yes,68,Medium,Medium
+BEN-0610,54,Female,Tertiary,Self-employed,Low,Tech Skills,59.5,5,5,8,No,No,Good,Medium,Far,No,38,Low,High
+BEN-0611,53,Male,Secondary,Unemployed,Low,Health,51.8,4,4,7,No,No,Good,Medium,Near,No,34,Low,Medium
+BEN-0612,36,Female,Tertiary,Student,High,Health,58.0,6,6,10,No,No,Good,Medium,Moderate,No,42,Low,High
+BEN-0613,51,Female,Primary,Self-employed,Low,Tech Skills,67.3,10,3,7,Yes,Yes,Poor,Low,Moderate,Yes,74,Medium,Low
+BEN-0614,33,Female,Secondary,Employed,Low,Livelihood,68.8,7,5,8,Yes,Yes,Poor,Low,Near,Yes,66,Medium,Low
+BEN-0615,46,Male,Secondary,Student,Low,Livelihood,51.8,3,3,4,No,No,Poor,Low,Moderate,No,27,Low,High
+BEN-0616,44,Male,Primary,Self-employed,Medium,Livelihood,86.6,6,3,7,Yes,Yes,Poor,Low,Moderate,Yes,72,Medium,Low
+BEN-0617,27,Male,Primary,Unemployed,Low,Tech Skills,67.6,6,1,5,Yes,Yes,Good,Low,Moderate,Yes,66,Medium,Medium
+BEN-0618,27,Male,None,Employed,Medium,Health,56.9,3,2,3,No,Yes,Good,High,Far,No,28,Low,High
+BEN-0619,18,Female,Tertiary,Self-employed,Low,Tech Skills,63.4,7,3,7,Yes,Yes,Poor,Medium,Far,Yes,66,Medium,Medium
+BEN-0620,22,Male,Secondary,Self-employed,Low,Health,42.4,4,4,7,Yes,No,Good,High,Moderate,No,38,Low,High
+BEN-0621,35,Female,Secondary,Unemployed,Low,Health,73.3,6,3,5,Yes,Yes,Good,High,Moderate,Yes,63,Medium,Medium
+BEN-0622,37,Male,Secondary,Student,Low,Health,33.2,6,4,8,Yes,No,None,High,Moderate,No,42,Low,High
+BEN-0623,23,Female,Secondary,Unemployed,Medium,Tech Skills,62.8,4,5,8,No,Yes,None,Medium,Moderate,No,37,Low,High
+BEN-0624,34,Male,Secondary,Self-employed,Medium,Tech Skills,49.9,3,4,5,No,Yes,Poor,High,Near,No,26,Low,High
+BEN-0625,43,Female,Secondary,Unemployed,Low,Health,58.1,6,2,7,Yes,Yes,Good,High,Far,No,53,Medium,High
+BEN-0626,26,Female,Secondary,Employed,High,Financial Literacy,34.9,4,3,5,Yes,Yes,Poor,High,Far,No,33,Low,High
+BEN-0627,31,Female,Primary,Student,Low,Tech Skills,72.7,8,1,6,Yes,Yes,Good,High,Near,Yes,74,Medium,Low
+BEN-0628,32,Female,Tertiary,Self-employed,Low,Livelihood,77.0,8,3,8,Yes,Yes,Good,Medium,Far,Yes,75,High,Low
+BEN-0629,38,Female,Tertiary,Self-employed,Low,Health,52.7,7,5,8,Yes,Yes,Good,Medium,Far,Yes,60,Medium,Medium
+BEN-0630,32,Male,Secondary,Unemployed,Low,Tech Skills,35.5,1,5,6,No,No,None,High,Moderate,No,17,Low,High
+BEN-0631,49,Female,Secondary,Employed,Medium,Health,61.4,7,4,9,Yes,Yes,None,Medium,Far,No,56,Medium,High
+BEN-0632,30,Male,Primary,Self-employed,Low,Tech Skills,72.7,8,3,5,Yes,Yes,Poor,High,Near,Yes,66,Medium,Low
+BEN-0633,35,Female,Tertiary,Self-employed,Low,Health,37.9,5,5,6,No,Yes,Good,Low,Near,No,26,Low,Medium
+BEN-0634,33,Male,Tertiary,Unemployed,Low,Health,100.0,7,5,10,Yes,No,Poor,Low,Near,Yes,82,High,Low
+BEN-0635,24,Female,Tertiary,Student,Low,Financial Literacy,70.4,4,4,5,No,Yes,Good,Medium,Moderate,Yes,47,Low,Medium
+BEN-0636,46,Male,Secondary,Unemployed,Low,Tech Skills,81.8,9,4,10,Yes,Yes,None,Low,Near,Yes,82,High,Low
+BEN-0637,26,Male,Primary,Unemployed,Medium,Health,56.0,2,1,4,Yes,Yes,Good,High,Far,No,39,Low,High
+BEN-0638,29,Female,Primary,Employed,Low,Livelihood,46.0,4,2,3,No,Yes,Good,Low,Near,No,27,Low,Medium
+BEN-0639,51,Male,Primary,Employed,Low,Health,75.4,8,3,9,Yes,Yes,Poor,High,Near,Yes,77,High,Low
+BEN-0640,58,Female,Primary,Unemployed,Low,Financial Literacy,68.1,6,3,7,Yes,Yes,Good,Low,Moderate,Yes,66,Medium,Medium
+BEN-0641,46,Female,None,Self-employed,Low,Tech Skills,69.6,6,5,9,Yes,No,Poor,High,Near,Yes,66,Medium,Medium
+BEN-0642,57,Male,Tertiary,Employed,Low,Tech Skills,59.9,3,4,6,No,Yes,Good,Medium,Moderate,No,32,Low,High
+BEN-0643,54,Male,None,Unemployed,Medium,Tech Skills,70.3,5,2,6,No,Yes,Poor,Low,Near,No,45,Low,Medium
+BEN-0644,37,Female,Primary,Student,High,Health,57.2,5,1,3,Yes,Yes,Good,Low,Far,Yes,55,Medium,Medium
+BEN-0645,50,Female,Tertiary,Unemployed,Low,Financial Literacy,75.1,5,5,8,No,Yes,Good,Medium,Moderate,Yes,56,Medium,Medium
+BEN-0646,30,Male,Secondary,Employed,High,Health,45.4,2,4,4,No,Yes,Good,High,Near,No,20,Low,High
+BEN-0647,36,Male,Secondary,Student,Low,Health,100.0,8,5,9,Yes,Yes,Good,High,Near,Yes,81,High,Low
+BEN-0648,40,Male,Secondary,Unemployed,Medium,Tech Skills,100.0,9,4,10,Yes,Yes,Poor,Medium,Near,Yes,88,High,Low
+BEN-0649,59,Female,Tertiary,Student,Medium,Livelihood,86.9,10,5,10,Yes,Yes,Good,Medium,Far,Yes,83,High,Low
+BEN-0650,54,Male,Secondary,Self-employed,Medium,Livelihood,93.9,8,4,8,Yes,Yes,Good,Low,Moderate,Yes,79,High,Low
+BEN-0651,38,Female,Secondary,Employed,Medium,Livelihood,61.8,6,3,7,Yes,No,Poor,Medium,Moderate,Yes,64,Medium,Medium
+BEN-0652,45,Male,Secondary,Self-employed,Low,Financial Literacy,93.3,8,3,9,Yes,Yes,Good,Medium,Near,Yes,84,High,Low
+BEN-0653,25,Female,Secondary,Self-employed,Low,Financial Literacy,61.7,5,4,6,Yes,Yes,Poor,Low,Far,No,45,Low,High
+BEN-0654,52,Male,Secondary,Self-employed,Low,Tech Skills,46.3,3,4,6,Yes,No,Poor,Medium,Near,No,35,Low,High
+BEN-0655,40,Female,Secondary,Student,Low,Livelihood,74.0,3,5,6,No,No,Good,High,Moderate,No,34,Low,High
+BEN-0656,39,Female,Primary,Student,Medium,Tech Skills,86.8,7,3,8,Yes,Yes,Poor,Low,Moderate,Yes,77,High,Low
+BEN-0657,50,Male,Tertiary,Student,Low,Tech Skills,67.6,6,5,9,No,No,Good,Low,Near,Yes,58,Medium,Medium
+BEN-0658,44,Female,Primary,Student,Low,Financial Literacy,49.8,5,1,3,No,Yes,Good,Low,Moderate,No,32,Low,High
+BEN-0659,19,Male,Primary,Employed,Low,Tech Skills,63.8,3,3,6,No,Yes,Good,Low,Near,No,36,Low,Medium
+BEN-0660,28,Female,Primary,Self-employed,Low,Health,37.5,2,2,4,No,No,Poor,Low,Near,No,22,Low,High
+BEN-0661,23,Male,Tertiary,Student,Medium,Tech Skills,59.2,3,6,9,No,No,Poor,Medium,Far,No,34,Low,High
+BEN-0662,49,Female,Secondary,Self-employed,Medium,Tech Skills,48.6,5,5,8,Yes,Yes,Poor,Low,Moderate,Yes,55,Medium,Medium
+BEN-0663,17,Female,Secondary,Unemployed,Low,Livelihood,44.0,4,4,4,No,Yes,None,High,Far,No,23,Low,High
+BEN-0664,25,Female,Tertiary,Employed,Low,Tech Skills,54.2,4,4,7,Yes,Yes,Good,High,Moderate,No,42,Low,High
+BEN-0665,42,Female,None,Unemployed,Low,Livelihood,33.0,2,2,4,No,Yes,None,High,Near,No,21,Low,High
+BEN-0666,47,Female,Secondary,Unemployed,Low,Tech Skills,66.3,9,4,9,Yes,No,Poor,Medium,Moderate,Yes,74,Medium,Medium
+BEN-0667,38,Male,Primary,Unemployed,Medium,Livelihood,62.3,7,2,6,Yes,Yes,None,Low,Moderate,Yes,66,Medium,Medium
+BEN-0668,54,Male,Primary,Unemployed,Low,Health,83.7,7,2,7,Yes,Yes,None,Low,Near,Yes,76,High,Low
+BEN-0669,57,Male,Secondary,Unemployed,Low,Livelihood,45.3,4,5,8,No,Yes,None,Low,Near,No,31,Low,High
+BEN-0670,21,Female,Tertiary,Unemployed,Low,Tech Skills,55.4,4,5,7,Yes,Yes,Good,High,Moderate,No,40,Low,High
+BEN-0671,58,Female,Primary,Unemployed,High,Tech Skills,27.6,3,2,5,Yes,Yes,Poor,High,Moderate,No,31,Low,High
+BEN-0672,43,Female,Secondary,Self-employed,Medium,Health,37.4,5,2,5,Yes,No,Poor,Medium,Near,No,39,Low,High
+BEN-0673,44,Male,Primary,Employed,Low,Tech Skills,84.2,6,3,8,Yes,Yes,Poor,Medium,Far,Yes,74,Medium,Medium
+BEN-0674,20,Male,Secondary,Unemployed,Low,Tech Skills,97.2,8,3,8,No,Yes,Good,Medium,Near,Yes,75,High,Low
+BEN-0675,43,Female,Secondary,Unemployed,Low,Financial Literacy,60.3,4,4,7,No,Yes,None,Medium,Near,No,37,Low,High
+BEN-0676,48,Male,Secondary,Student,High,Livelihood,59.5,6,4,7,Yes,Yes,Good,High,Near,No,48,Low,Medium
+BEN-0677,42,Female,Secondary,Unemployed,Low,Financial Literacy,58.8,7,2,7,Yes,Yes,Poor,Low,Far,Yes,67,Medium,Medium
+BEN-0678,19,Female,Primary,Student,Low,Tech Skills,84.2,9,3,8,Yes,Yes,Poor,Medium,Near,Yes,80,High,Low
+BEN-0679,39,Female,Secondary,Self-employed,High,Tech Skills,64.8,6,5,8,Yes,Yes,Good,Medium,Moderate,Yes,62,Medium,Medium
+BEN-0680,58,Female,Secondary,Unemployed,Medium,Livelihood,70.3,7,5,8,No,Yes,Poor,Low,Near,Yes,58,Medium,Low
+BEN-0681,48,Male,Secondary,Student,Low,Livelihood,58.8,3,4,6,No,No,Good,Medium,Moderate,No,32,Low,High
+BEN-0682,22,Male,None,Employed,Low,Tech Skills,53.0,3,1,5,Yes,Yes,Poor,High,Moderate,No,43,Low,High
+BEN-0683,59,Female,Secondary,Unemployed,Low,Livelihood,55.6,1,5,6,No,Yes,None,Low,Near,No,24,Low,High
+BEN-0684,59,Female,Secondary,Unemployed,Low,Tech Skills,68.1,7,4,8,Yes,Yes,Good,Medium,Far,Yes,68,Medium,Medium
+BEN-0685,23,Male,Primary,Employed,Low,Livelihood,49.3,3,2,4,No,Yes,Poor,Medium,Near,No,28,Low,High
+BEN-0686,52,Male,Primary,Student,High,Livelihood,83.3,8,2,6,Yes,No,Good,Low,Near,Yes,75,High,Low
+BEN-0687,34,Male,Secondary,Student,High,Financial Literacy,51.4,1,4,5,No,Yes,None,Low,Moderate,No,22,Low,High
+BEN-0688,42,Female,Secondary,Student,Low,Health,68.8,6,5,10,Yes,Yes,None,Low,Moderate,Yes,69,Medium,Medium
+BEN-0689,36,Male,Primary,Unemployed,Low,Financial Literacy,91.4,8,2,8,No,Yes,Good,Low,Near,Yes,75,High,Low
+BEN-0690,51,Female,Tertiary,Student,Low,Health,60.6,5,6,10,Yes,No,Poor,Medium,Moderate,Yes,61,Medium,Medium
+BEN-0691,60,Male,Secondary,Unemployed,Low,Livelihood,78.9,7,2,5,Yes,Yes,Poor,High,Near,Yes,69,Medium,Low
+BEN-0692,51,Female,Secondary,Employed,Medium,Tech Skills,35.9,3,3,6,Yes,Yes,Poor,High,Moderate,No,34,Low,High
+BEN-0693,57,Male,Secondary,Employed,Low,Financial Literacy,54.4,5,2,5,Yes,Yes,Poor,High,Moderate,No,45,Low,High
+BEN-0694,58,Female,Secondary,Student,Low,Livelihood,59.4,7,3,6,Yes,Yes,Poor,Medium,Far,Yes,62,Medium,Medium
+BEN-0695,20,Female,Secondary,Self-employed,Low,Health,89.9,10,6,10,Yes,No,Poor,Medium,Moderate,Yes,81,High,Low
+BEN-0696,27,Male,Tertiary,Employed,Low,Tech Skills,35.6,3,7,8,No,Yes,Good,Medium,Moderate,No,21,Low,High
+BEN-0697,48,Male,Secondary,Student,Low,Financial Literacy,74.7,6,4,7,Yes,Yes,Good,Low,Moderate,Yes,66,Medium,Low
+BEN-0698,42,Female,Secondary,Student,Medium,Tech Skills,79.4,6,3,5,No,Yes,None,Medium,Near,Yes,57,Medium,Medium
+BEN-0699,18,Male,Secondary,Self-employed,Medium,Health,53.0,5,4,6,No,No,Good,Medium,Near,No,34,Low,Medium
+BEN-0700,20,Male,Secondary,Student,Low,Health,50.0,3,4,7,Yes,Yes,Poor,High,Far,No,39,Low,High
+BEN-0701,39,Female,None,Student,Medium,Tech Skills,81.6,8,1,6,Yes,Yes,Good,Medium,Near,Yes,77,High,Low
+BEN-0702,43,Female,Secondary,Student,Low,Financial Literacy,65.6,6,3,8,Yes,No,None,Low,Moderate,Yes,67,Medium,Medium
+BEN-0703,23,Female,Secondary,Self-employed,Medium,Financial Literacy,87.9,7,5,9,Yes,Yes,Poor,High,Near,Yes,75,High,Low
+BEN-0704,23,Male,Tertiary,Employed,Low,Health,61.3,3,4,7,No,No,Good,Low,Far,No,35,Low,High
+BEN-0705,21,Female,Secondary,Self-employed,Low,Tech Skills,76.6,3,3,4,No,No,Good,High,Near,Yes,47,Low,Medium
+BEN-0706,41,Female,Secondary,Employed,High,Tech Skills,40.0,3,4,6,No,No,Good,High,Far,No,25,Low,High
+BEN-0707,16,Male,Tertiary,Self-employed,Low,Tech Skills,46.6,6,5,9,Yes,Yes,None,High,Moderate,Yes,58,Medium,High
+BEN-0708,41,Male,Secondary,Employed,Low,Financial Literacy,53.8,1,3,4,No,Yes,Poor,High,Near,No,23,Low,High
+BEN-0709,37,Male,Primary,Employed,Low,Tech Skills,46.8,4,3,5,No,No,Good,Low,Moderate,No,29,Low,High
+BEN-0710,36,Male,Primary,Employed,Low,Tech Skills,69.8,8,3,6,Yes,No,Poor,Medium,Moderate,Yes,68,Medium,Medium
+BEN-0711,46,Male,Primary,Unemployed,Low,Livelihood,52.6,4,5,7,No,No,Good,High,Near,No,31,Low,High
+BEN-0712,39,Male,None,Unemployed,Low,Tech Skills,61.6,5,2,5,Yes,Yes,Good,High,Near,Yes,59,Medium,Medium
+BEN-0713,48,Male,Secondary,Employed,Medium,Financial Literacy,83.0,7,4,9,Yes,Yes,Good,Low,Moderate,Yes,76,High,Low
+BEN-0714,50,Female,Secondary,Unemployed,Low,Health,60.0,6,6,10,Yes,Yes,Good,Low,Moderate,Yes,63,Medium,Medium
+BEN-0715,57,Female,Secondary,Unemployed,Low,Health,82.8,8,3,8,Yes,Yes,Poor,Medium,Near,Yes,77,High,Low
+BEN-0716,51,Female,None,Student,Low,Health,39.3,3,1,3,No,Yes,None,Medium,Far,No,25,Low,High
+BEN-0717,39,Male,Secondary,Self-employed,Medium,Livelihood,80.2,7,4,7,Yes,No,None,Medium,Near,Yes,70,Medium,Medium
+BEN-0718,38,Female,Primary,Student,Low,Livelihood,56.5,4,4,8,Yes,Yes,None,High,Near,No,46,Low,High
+BEN-0719,26,Female,Tertiary,Employed,Low,Health,74.8,7,5,10,Yes,Yes,Good,High,Moderate,Yes,73,Medium,Low
+BEN-0720,42,Male,Primary,Unemployed,Low,Health,79.5,8,3,8,Yes,Yes,Good,Medium,Near,Yes,76,High,Low
+BEN-0721,22,Female,Secondary,Self-employed,Medium,Tech Skills,86.4,9,3,9,Yes,Yes,Poor,Low,Near,Yes,83,High,Low
+BEN-0722,57,Female,Secondary,Employed,Medium,Financial Literacy,60.5,6,4,6,Yes,No,None,Medium,Moderate,No,46,Low,High
+BEN-0723,54,Male,Secondary,Unemployed,Low,Financial Literacy,39.7,5,5,5,No,Yes,Poor,Medium,Near,No,24,Low,High
+BEN-0724,21,Male,Secondary,Self-employed,Medium,Financial Literacy,90.1,8,3,9,Yes,Yes,Poor,Low,Near,Yes,83,High,Low
+BEN-0725,51,Female,Secondary,Self-employed,Low,Livelihood,60.8,6,4,8,No,Yes,Poor,Low,Moderate,Yes,55,Medium,Medium
+BEN-0726,21,Female,Primary,Unemployed,Low,Tech Skills,78.1,7,2,6,Yes,Yes,Poor,Medium,Moderate,Yes,71,Medium,Low
+BEN-0727,48,Female,Tertiary,Student,Low,Financial Literacy,59.7,6,4,7,No,Yes,None,Low,Far,No,40,Low,High
+BEN-0728,19,Male,Secondary,Unemployed,Low,Financial Literacy,43.2,5,4,6,No,No,Poor,Medium,Moderate,No,30,Low,High
+BEN-0729,37,Male,Secondary,Student,Low,Tech Skills,59.2,6,4,8,Yes,No,Good,Low,Moderate,Yes,63,Medium,Medium
+BEN-0730,45,Female,Tertiary,Employed,Low,Livelihood,90.2,10,5,8,Yes,Yes,Good,Low,Near,Yes,79,High,Low
+BEN-0731,48,Male,Tertiary,Employed,Low,Health,57.8,5,4,8,No,Yes,Poor,Low,Moderate,No,40,Low,Medium
+BEN-0732,34,Female,Primary,Student,Low,Financial Literacy,90.1,7,1,5,Yes,Yes,Good,Medium,Near,Yes,76,High,Low
+BEN-0733,57,Female,Primary,Unemployed,Low,Financial Literacy,56.5,4,3,5,No,Yes,None,Medium,Near,No,33,Low,High
+BEN-0734,50,Male,Primary,Student,Medium,Livelihood,73.3,8,2,6,Yes,Yes,Poor,Medium,Far,Yes,72,Medium,Medium
+BEN-0735,25,Female,Primary,Unemployed,Medium,Tech Skills,77.9,9,5,10,Yes,No,Good,Low,Moderate,Yes,78,High,Low
+BEN-0736,46,Female,Secondary,Self-employed,Low,Tech Skills,70.0,5,6,9,Yes,Yes,Good,High,Moderate,Yes,62,Medium,Medium
+BEN-0737,48,Female,Tertiary,Self-employed,Low,Livelihood,53.8,4,7,10,No,No,Poor,Medium,Near,No,34,Low,High
+BEN-0738,31,Male,Tertiary,Unemployed,Low,Livelihood,75.3,7,4,8,Yes,Yes,Poor,Medium,Near,Yes,70,Medium,Low
+BEN-0739,49,Male,Secondary,Student,Low,Tech Skills,79.7,6,5,8,No,Yes,Good,Medium,Moderate,Yes,59,Medium,Medium
+BEN-0740,56,Male,Secondary,Unemployed,Low,Livelihood,47.2,6,5,7,No,Yes,None,High,Moderate,No,34,Low,High
+BEN-0741,52,Female,Tertiary,Unemployed,Low,Tech Skills,73.4,7,6,10,Yes,Yes,Good,High,Moderate,Yes,70,Medium,Low
+BEN-0742,50,Female,Tertiary,Employed,Medium,Financial Literacy,77.6,7,5,10,Yes,Yes,Good,Medium,Near,Yes,74,Medium,Low
+BEN-0743,44,Male,Primary,Self-employed,Medium,Livelihood,74.7,9,4,9,Yes,No,Good,Medium,Near,Yes,77,High,Low
+BEN-0744,28,Female,Secondary,Self-employed,Low,Tech Skills,95.1,9,4,10,Yes,Yes,Poor,Low,Moderate,Yes,86,High,Low
+BEN-0745,51,Male,Tertiary,Self-employed,Low,Tech Skills,74.8,7,5,9,No,Yes,Poor,Medium,Moderate,Yes,62,Medium,Medium
+BEN-0746,32,Male,Primary,Self-employed,Medium,Livelihood,69.1,4,1,7,Yes,Yes,None,Medium,Near,Yes,67,Medium,Medium
+BEN-0747,39,Female,Secondary,Self-employed,Low,Livelihood,84.0,7,5,10,Yes,Yes,Good,Low,Near,Yes,76,High,Low
+BEN-0748,30,Male,Tertiary,Unemployed,Medium,Livelihood,43.2,4,5,7,No,Yes,None,High,Near,No,28,Low,High
+BEN-0749,30,Female,Tertiary,Self-employed,Low,Tech Skills,54.6,6,5,7,No,Yes,Poor,High,Near,No,36,Low,High
+BEN-0750,23,Female,Tertiary,Student,Low,Livelihood,76.3,6,5,9,Yes,Yes,Good,Medium,Moderate,Yes,69,Medium,Low
