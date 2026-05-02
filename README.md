@@ -188,3 +188,9 @@ This project is strong for a data, AI, NGO, M&E, or social-impact portfolio beca
 - Track beneficiary progress over time
 - Add SHAP or feature importance explanations
 - Deploy on Streamlit Community Cloud, Render, or Hugging Face Spaces
+
+## Ethical Disclaimer
+
+This system is a decision-support tool and should not replace human judgment. Predictions should be used alongside field observations, beneficiary feedback, and professional NGO decision-making.
+
+The model is designed to support early intervention, not to exclude beneficiaries from programs.
