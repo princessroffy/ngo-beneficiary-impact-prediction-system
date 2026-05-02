@@ -1,3 +1,4 @@
+<img width="1470" height="683" alt="Screenshot 2026-05-02 at 11 44 16" src="https://github.com/user-attachments/assets/219be361-3756-47db-8d67-9d216ef7ebaf" />
 # Beneficiary Impact Prediction System for NGO Program Success
 
 A machine learning portfolio project that helps an NGO estimate beneficiary impact, identify dropout risk, and recommend practical support actions.
